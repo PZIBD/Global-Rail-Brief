@@ -66,6 +66,13 @@ footer a{color:var(--blue);text-decoration:none}
 .cal-legend i.lg-new{background:#fffdf7;border-color:#f5c871}
 .cal-legend i.lg-today{background:#fff;border-color:#1b6ec2;box-shadow:inset 0 0 0 2px #1b6ec2}
 @media(max-width:640px){.cal-grid,.cal-week{gap:4px}.cal-cell,.cal-cell.is-empty{min-height:40px;font-size:13px}.cal-month{padding:0 12px 14px}.cal-big{font-size:24px}.cal-mh{padding:14px 2px 12px}.cal-head{padding-top:20px}}
+.cal-tt{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.cal-nav{margin-left:auto;display:flex;align-items:center;gap:8px}
+.cal-btn{border:1px solid #dbe3ec;background:#fff;color:#16202b;min-width:30px;height:30px;border-radius:9px;cursor:pointer;font-size:16px;line-height:1;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;font-family:inherit;transition:border-color .15s,color .15s,background .15s}
+.cal-btn:hover:not(:disabled){border-color:#0b5fa5;color:#0b5fa5;background:#f2f7fd}
+.cal-btn:disabled{opacity:.35;cursor:not-allowed}
+.cal-sel{height:30px;border:1px solid #dbe3ec;border-radius:9px;background:#fff;color:#16202b;font-family:inherit;font-size:13px;padding:0 8px;cursor:pointer;outline:0}
+.cal-sel:focus{border-color:#0b5fa5;box-shadow:0 0 0 3px rgba(11,95,165,.10)}
 /*/ARCH-CAL*/
 </style>
 <!--SRCH-CSS--><style>
@@ -600,9 +607,9 @@ mark.srch-mark{background:#fff1a8;color:#111;padding:0 1px;border-radius:2px}
   /* 2) 标题下的说明改写 */
   var hp = document.querySelector('.head p');
   if(hp) hp.textContent = '共 ' + items.length + ' 期 · 仅显示最新 ' +
-    Math.min(RECENT, items.length) + ' 期，更早的请在上方轨道日历中按日期查看';
+    Math.min(RECENT, items.length) + ' 期，更早的请在上方的轨道日历中切换月份查看';
 
-  /* 3) 按月分组，最新月份在前 */
+  /* 3) 按月分组，最新月份在前（单月翻页视图） */
   var months = {}, order = [];
   items.forEach(function(o){
     var k = o.y + '-' + (o.mo < 10 ? '0' + o.mo : o.mo);
@@ -616,16 +623,47 @@ mark.srch-mark{background:#fff1a8;color:#111;padding:0 1px;border-radius:2px}
   var WD = [['一',0],['二',0],['三',0],['四',0],['五',0],['六',1],['日',1]];
   var today = '';
   try{ today = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai'}).format(new Date()); }catch(e){}
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
 
-  var html = '<div class="cal-head"><h2>轨道日历</h2><p>按月查看全部往期，点击日期直接跳转当期</p></div>';
-  order.forEach(function(k){
-    var g = months[k], map = {};
+  var sec = document.createElement('section');
+  sec.className = 'cal-wrap'; sec.id = 'archCal';
+  sec.innerHTML =
+    '<div class="cal-head"><div class="cal-tt"><h2>轨道日历</h2>' +
+    '<p>按月查看全部往期，点击日期直接跳转当期</p></div>' +
+    '<div class="cal-nav">' +
+    '<button type="button" class="cal-btn" id="calPrev" title="上一月（更早）">&#8249;</button>' +
+    '<select class="cal-sel" id="calSel" title="选择月份" aria-label="选择月份"></select>' +
+    '<button type="button" class="cal-btn" id="calNext" title="下一月（更新）">&#8250;</button>' +
+    '</div></div>' +
+    '<div id="calBody"></div>' +
+    '<div class="cal-legend"><span><i class="lg lg-new"></i>最新 ' + RECENT + ' 期</span>' +
+    '<span><i class="lg"></i>更早往期（点击跳转）</span>' +
+    '<span><i class="lg lg-today"></i>今日</span>' +
+    '<span>灰色＝当日未出刊</span></div>';
+  grid.parentNode.insertBefore(sec, grid);
+
+  var body = document.getElementById('calBody');
+  var sel = document.getElementById('calSel');
+  var btnPrev = document.getElementById('calPrev');
+  var btnNext = document.getElementById('calNext');
+  var cur = 0;
+
+  order.forEach(function(k, i){
+    var g = months[k];
+    var op = document.createElement('option');
+    op.value = i;
+    op.textContent = g.y + ' 年 ' + g.mo + ' 月（' + g.list.length + ' 期）';
+    sel.appendChild(op);
+  });
+
+  function paint(i){
+    cur = Math.max(0, Math.min(order.length - 1, i));
+    var g = months[order[cur]], map = {};
     g.list.forEach(function(o){ map[o.d] = o; });
     var startWd = (new Date(g.y, g.mo - 1, 1).getDay() + 6) % 7;   /* 周一为首列 */
     var days = new Date(g.y, g.mo, 0).getDate();
-    var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
     var cells = '';
-    for(var i = 0; i < startWd; i++) cells += '<span class="cal-cell is-empty"></span>';
+    for(var j = 0; j < startWd; j++) cells += '<span class="cal-cell is-empty"></span>';
     for(var d = 1; d <= days; d++){
       var o = map[d], isToday = today === g.y + '-' + pad(g.mo) + '-' + pad(d);
       if(o){
@@ -638,22 +676,20 @@ mark.srch-mark{background:#fff1a8;color:#111;padding:0 1px;border-radius:2px}
     }
     var wdHtml = '';
     WD.forEach(function(w){ wdHtml += '<span class="cal-wd' + (w[1] ? ' we' : '') + '">' + w[0] + '</span>'; });
-    html += '<div class="cal-month">' +
+    body.innerHTML = '<div class="cal-month">' +
       '<div class="cal-mh"><span class="cal-big">' + g.mo + '</span>' +
       '<span class="cal-mtxt"><b>' + g.y + ' 年</b><i>' + EN[g.mo - 1] + '</i></span>' +
       '<span class="cal-cnt">' + g.list.length + ' 期</span></div>' +
       '<div class="cal-week">' + wdHtml + '</div>' +
       '<div class="cal-grid">' + cells + '</div></div>';
-  });
-  html += '<div class="cal-legend"><span><i class="lg lg-new"></i>最新 ' + RECENT + ' 期</span>' +
-          '<span><i class="lg"></i>更早往期（点击跳转）</span>' +
-          '<span><i class="lg lg-today"></i>今日</span>' +
-          '<span>灰色＝当日未出刊</span></div>';
-
-  var sec = document.createElement('section');
-  sec.className = 'cal-wrap'; sec.id = 'archCal';
-  sec.innerHTML = html;
-  grid.parentNode.insertBefore(sec, grid);
+    sel.value = cur;
+    btnPrev.disabled = (cur >= order.length - 1);   /* 已是最早月份 */
+    btnNext.disabled = (cur <= 0);                  /* 已是最新月份 */
+  }
+  btnPrev.addEventListener('click', function(){ paint(cur + 1); });
+  btnNext.addEventListener('click', function(){ paint(cur - 1); });
+  sel.addEventListener('change', function(){ paint(+sel.value); });
+  paint(0);
 })();
 </script>
 <!--/ARCH-CAL-JS-->

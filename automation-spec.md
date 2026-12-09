@@ -1,4 +1,4 @@
-# 轨道出海日报 · 云端编纂规范 automation-spec v2.19（2026-11-10 起生效；2026-11-13 修订：社媒凭据自检、四态必写、窗口日口径、人工补录三基线同写；硬校验⑰计数对齐 v2.8 词表；2026-11-19 修订：PO 清单修订——删除 PO-08 阿根廷客车、PO-09 更名利雅得KAFD金融城单轨、PO-25 转机会跟踪，舆情跟踪 25→24 条；2026-11-20 修订：按官方项目表对齐——PO-04 复名圣保罗DRT、PO-05/06/07 转机会跟踪、PO-25 转正、新增 PO-26~31 六条；历史项目补录新增 PO-32/33，舆情跟踪 24→32 条；2026-11-23 修订：回溯补录自动重发——【2.5】⑥ 新增 state.backfill_pending 触发器，复盘落库即自动渲染重发，【0 幂等】增加对应豁免分支；2026-11-23 修订 v2.15：社媒链路重构（P-003/P-007）——【1.5】新增候选池双闸（账号闸＋事实闸），非官方账号与无事实节点内容降级 PART07，词表仍全量执行；账号扩充（P-006）——【1.5.2】请求 A 业主词 11→13、handles 12→14，【1.5.3】FB 23→24 页；硬校验⑰计数同步；同日修订 v2.16：境外社媒脱敏（主编指令）——【4 成稿】新增期面禁现需翻墙平台名条款，来源字段改写为描述性名称＋（不可访问），原链转存台账 lang_note 与审计映射表；2026-11-30 修订 v2.17：拉美西语源覆盖强化（P-009，主编 2026-11-30 批准）——【2 检索定级】拉美区固定组新增西语查询「tren OR ferrocarril proyecto <月份> 2026」（当月月份同步替换），【2.5】①头部扫描站点定向清单新增 site:valoraanalitik.com 与 site:infrapppworld.com 两项，配套台账新增拉美源 SRC-066~069（ANI 哥伦比亚、秘鲁 MTC、Valora Analitik、巴西交通部，2026-11-30 WebFetch 核验入库）纳入轮转直采；修订依据：11-30 自查哥伦比亚两条大条目（La Dorada—Chiriguaná 财务关闭、加勒比铁路重启）同周整期漏收，均西语首发；同日合并：恢复 main 分支误回退丢失的 v2.10~v2.16 修订（2026-11-30 09:01 commit 223b5a3 曾将规范整体降回 v2.9），并保留其新增的【5.5.0 推送前硬闸门】三处改动——【常量】与【4 成稿】版式来源改为上一期镜像 GitHub Pages 原始 HTML、新增【5.5.0】五项推送前机械校验；2026-12-02 修订 v2.18：付费墙佐证规则（P-008，主编 2026-11-25 13:42 授权、2026-12-02 08:46 二次确认）——【2】新增【2.7 付费墙佐证规则】：付费行业媒体墙前摘要＋业主/运营方官网招标·授标索引页双源互证可作 T2 佐证收入条目，confidence 最高记 B、金额字段写「未披露」、lang_note 必含「未取得全文，以业主公告页为准」，业主公告页不可得则维持溯源未果不入队；同次修复：main 分支再次被回退（commit b731be1 将规范整体降回 v2.9），本版已恢复 v2.10~v2.17 全部修订并保留【5.5.0】硬闸门；2026-12-02 修订 v2.19：稳定性·规范基线（P-010，主编 2026-12-02 08:56 批准）——【9 稳定性硬规则】新增⑤「规范版本单调性闸门」：写入前机械比对远端 HEAD 版本号与章节标题集合，低于远端或标题集合缺项即中止不推送，禁止旧模板整文件覆盖，commit message 必含目标版本号
+# 轨道出海日报 · 云端编纂规范 automation-spec v2.20（2026-11-10 起生效；2026-12-09 主编裁定：社媒三平台规则统一重构——语言权重英:西:葡:俄=5:2:1:2、三大类词统一初筛＋轨道行业复检、竞品收敛为7家、新增个人媒体Top3子栏；2026-11-13 修订：社媒凭据自检、四态必写、窗口日口径、人工补录三基线同写；硬校验⑰计数对齐 v2.8 词表；2026-11-19 修订：PO 清单修订——删除 PO-08 阿根廷客车、PO-09 更名利雅得KAFD金融城单轨、PO-25 转机会跟踪，舆情跟踪 25→24 条；2026-11-20 修订：按官方项目表对齐——PO-04 复名圣保罗DRT、PO-05/06/07 转机会跟踪、PO-25 转正、新增 PO-26~31 六条；历史项目补录新增 PO-32/33，舆情跟踪 24→32 条；2026-11-23 修订：回溯补录自动重发——【2.5】⑥ 新增 state.backfill_pending 触发器，复盘落库即自动渲染重发，【0 幂等】增加对应豁免分支；2026-11-23 修订 v2.15：社媒链路重构（P-003/P-007）——【1.5】新增候选池双闸（账号闸＋事实闸），非官方账号与无事实节点内容降级 PART07，词表仍全量执行；账号扩充（P-006）——【1.5.2】请求 A 业主词 11→13、handles 12→14，【1.5.3】FB 23→24 页；硬校验⑰计数同步；同日修订 v2.16：境外社媒脱敏（主编指令）——【4 成稿】新增期面禁现需翻墙平台名条款，来源字段改写为描述性名称＋（不可访问），原链转存台账 lang_note 与审计映射表；2026-11-30 修订 v2.17：拉美西语源覆盖强化（P-009，主编 2026-11-30 批准）——【2 检索定级】拉美区固定组新增西语查询「tren OR ferrocarril proyecto <月份> 2026」（当月月份同步替换），【2.5】①头部扫描站点定向清单新增 site:valoraanalitik.com 与 site:infrapppworld.com 两项，配套台账新增拉美源 SRC-066~069（ANI 哥伦比亚、秘鲁 MTC、Valora Analitik、巴西交通部，2026-11-30 WebFetch 核验入库）纳入轮转直采；修订依据：11-30 自查哥伦比亚两条大条目（La Dorada—Chiriguaná 财务关闭、加勒比铁路重启）同周整期漏收，均西语首发；同日合并：恢复 main 分支误回退丢失的 v2.10~v2.16 修订（2026-11-30 09:01 commit 223b5a3 曾将规范整体降回 v2.9），并保留其新增的【5.5.0 推送前硬闸门】三处改动——【常量】与【4 成稿】版式来源改为上一期镜像 GitHub Pages 原始 HTML、新增【5.5.0】五项推送前机械校验；2026-12-02 修订 v2.18：付费墙佐证规则（P-008，主编 2026-11-25 13:42 授权、2026-12-02 08:46 二次确认）——【2】新增【2.7 付费墙佐证规则】：付费行业媒体墙前摘要＋业主/运营方官网招标·授标索引页双源互证可作 T2 佐证收入条目，confidence 最高记 B、金额字段写「未披露」、lang_note 必含「未取得全文，以业主公告页为准」，业主公告页不可得则维持溯源未果不入队；同次修复：main 分支再次被回退（commit b731be1 将规范整体降回 v2.9），本版已恢复 v2.10~v2.17 全部修订并保留【5.5.0】硬闸门；2026-12-02 修订 v2.19：稳定性·规范基线（P-010，主编 2026-12-02 08:56 批准）——【9 稳定性硬规则】新增⑤「规范版本单调性闸门」：写入前机械比对远端 HEAD 版本号与章节标题集合，低于远端或标题集合缺项即中止不推送，禁止旧模板整文件覆盖，commit message 必含目标版本号
 
 
 
@@ -30,75 +30,81 @@
 
 
 
-【1.5 社媒采集】（命令与凭据见任务提示词；词表见本节 1.5.1–1.5.3，为唯一权威版本，任务侧只存命令不存词表）三份返回一律丢弃错误占位项（含 error 字段、url 为 /api/graphql 或 /photo/?、text 为空），只留真实帖子；非中英文帖须译成中文摘要，主体、金额、里程、时间按原文事实保留。归一为 {platform,author,published_at,text,url,metrics,**lang,lang_src**}，只留窗口内，写 /workspace/social.json 并记 sources；单平台失败只记录不中断。
+【1.5 社媒采集】（命令与凭据见任务提示词；统一检索规则见本节 1.5.1–1.5.5，为唯一权威版本，任务侧只存命令不存词表）三份返回一律丢弃错误占位项（含 error 字段、url 为 /api/graphql 或 /photo/?、text 为空），只留真实帖子；非中英文帖须译成中文摘要，主体、金额、里程、时间按原文事实保留。归一为 {platform,author,published_at,text,url,metrics,**lang,lang_src**}，只留窗口内，写 /workspace/social.json 并记 sources；单平台失败只记录不中断。
 
-**候选池双闸（2026-11-23 v2.15 新增，P-003/P-007；解决「社媒有量无质」：11-23 采集 254 条入刊 0 条，20 期中社媒主源 6 条全部来自官方账号首发）**：①**账号闸**——仅官方账号的帖子可进项目候选池，即【1.5.1–1.5.3】清单内已核实账号，及检索中经官方自证新发现的账号（按【1.5.2】账号纪律核实）；非官方账号（铁路科普、旅游打卡、粉丝站、运营客服类）命中词表的内容**不进候选池**，一律只写 PART07 舆情；②**事实闸**——官方帖须含事实节点词（开通/通车/投运/签约/授标/招标/融资/送电/开工/交付/批复/并购等）才进候选池；无事实节点的官方帖（科普、客流播报、票价与服务提醒）只进 PART07。词表仍按【1.5.1–1.5.3】全量执行（硬校验⑰不变），但其作用域调整为：发现官方账号新帖＋供给 PART07 舆情素材，不再由词表命中直接生成项目条目。效果目标：社媒主源条目 0 条/日 → 1–3 条/日，且多为 T1 可定 A。
+**候选池双闸（2026-11-23 v2.15 新增，P-003/P-007；解决「社媒有量无质」：11-23 采集 254 条入刊 0 条，20 期中社媒主源 6 条全部来自官方账号首发）**：①**账号闸**——仅官方账号的帖子可进项目候选池，即【1.5.1–1.5.4】清单内已核实账号，及检索中经官方自证新发现的账号（按本节账号纪律核实）；非官方账号（铁路科普、旅游打卡、粉丝站、运营客服类）命中词表的内容**不进候选池**，一律只写 PART07 舆情；②**事实闸**——官方帖须含事实节点词（开通/通车/投运/签约/授标/招标/融资/送电/开工/交付/批复/并购等）才进候选池；无事实节点的官方帖（科普、客流播报、票价与服务提醒）只进 PART07。三大类词仍按【1.5.1–1.5.5】全量执行（硬校验⑰不变），并统一走②初筛＋③两级判定：命中不等于成条，须经轨道行业复检。另设「个人媒体 Top3」（【1.5.5】）：非官方账号的高互动内容按转发×0.5＋评论×0.3＋点赞×0.2 取前 3 条，渲染为 PART07 固定子栏。效果目标：社媒主源条目 0 条/日 → 1–3 条/日，且多为 T1 可定 A。
 
 **语种判定与落盘（2026-11-12 v2.8 新增，每帖必填 lang）**：`lang` 取 BCP-47 或 ISO 639-1（如 en／ar／ru／pt-BR／id／th／es／ms），`lang_src` 注明来源，判定优先级按平台分别执行——①X：直接采信返回的 `lang` 字段（Twitter 官方分类器，标 `x-native`），**不得自行重判**，仅在其缺失时由正文判定并标 `guess`；②YouTube：依次取 `snippet.defaultAudioLanguage` → `snippet.defaultLanguage`（标 `yt-meta`），两者皆空则按标题文字脚本判定（标 `guess`），仍无法判定标 `unknown`；③FB：采集器无语言字段，由正文判定并标 `model`。lang 只记原文语言，中文摘要另存于译文字段，不得用译后语言覆盖 lang。**注意边界**：YouTube 只返回标题与描述，视频口播内容不可读（字幕下载需频道授权），因此其 lang 反映的是元数据语言而非音频语言；FB 的 media 项含 `ocrText`（图片内文字 OCR），涉及项目事实的图片帖须读取该字段，不得只看 text。
 
 【语种覆盖原则（同上，v2.8）】本刊社媒不设语言门槛：能读到即收录，读到即译；但**事实性字段（金额、里程、数量、日期）在二档语言（阿语／俄语／波斯语／乌尔都语／孟加拉语／缅甸语／泰米尔语／韩语／日语等）中须与官网稿或英文稿交叉核对**，单源且无法互证时在备注标「该语种单源，数字未二次核」。
 
-**社媒三平台词表与检索逻辑（2026-11-12 v2.7 重构：由中企视角转为业主一手视角）**
+**社媒三平台统一检索规则（2026-12-09 v2.20 主编裁定重构：三平台由「各管一套词表」改为「同一套语言权重＋三大类词＋两级判定」）**
 
-平台分工（按内容形态匹配，不得互相替代）：
-
+平台分工保留（按内容形态匹配），检索规则不再分平台各自为政：
 － YouTube＝视频形态节点：投运／通车／首车下线／开工仪式／交付现场；
-
 － X＝短讯形态节点：招标公告、授标、签约、规划批复、部长表态（速度最快、一手性最强）；
+－ FB＝业主运营动态：客流、票价、免费乘车、服务变更、停运、投诉（主要进 PART07 舆情）。FB 只能按主页抓取、不支持关键词，故其语言权重只能靠主页清单的语种构成尽量体现，精确的 5:2:1:2 比例由 X／YouTube 承担——此为平台技术约束，如实执行，不得在汇报中声称 FB 已精确按比例。
 
-－ FB＝业主运营动态：客流、票价、免费乘车、服务变更、停运、投诉（主要进 PART07 舆情）。
+**① 语言权重（英:西:葡:俄 = 5:2:1:2，硬约束）**：主检索组总数按此比例分配——英语 50%／西班牙语 20%／葡萄牙语 10%／俄语 20%（例：每平台 30 组＝英 15／西 6／葡 3／俄 6；X 各路 maxItems 英 200／西 100／葡 60／俄 100）。西语覆盖拉美，葡语覆盖巴西／莫桑比克，俄语覆盖独联体，英语覆盖全球及综合媒体。阿语（中东业主）、中文（中企动态）作补充路各 ≤2 组，不计入 5:2:1:2 分母，不得挤占四语配额。
 
-**配比铁律**：中企词 ≤3 组；对应区域政府／铁路局／运营商（下称业主）词 ≥14 组；竞品词 ≥5 组。**业主词优先于中企词**——某区业主词命中即作该区首要候选，中企词仅作补充。严禁把社媒环节写成中企战报。
+**② 三大类检索词（初筛层，三平台统一）**：
+－ 类1 机构主体词：六区相关国家政府外交部／规划部／交通部／国土空间／建设部等政府部门、地铁公司／铁路运营商、咨询类公司、权威新闻媒体（综合性＋轨道行业类）；竞品 7 家（见④）归入本类。
+－ 类2 轨道专业词：轨道／铁路／轻轨／单轨／地铁／有轨／APM／DRT／ART 等（按语种写当地词）。
+－ 类3 进度类词：招标／授标／规划／计划／筹划／开工／交付等。
+检索式＝类1 × 类2 × 类3 交叉组合（每语言按①权重分配组合数，三平台统一执行）；命中任一检索式即入 raw 初筛池。
 
-**语种策略（2026-11-12 v2.8 重写）**：三平台对语言的适配方式不同，不得用同一套词打三处——①YouTube：**本地语效果最好**，业主词用「机构名／缩写＋本地语关键词」原样搜（如 KAI kereta api、SRT Thailand รถไฟ、الاتحاد للقطارات）；②X：本地语命中率低于英文，主请求一律用机构英文名（Etihad Rail、ONCF），本地语另开**独立请求**并用 `tweetLanguage` 过滤（见【1.5.2】分层请求），不得把本地语词混进主请求稀释英文配额；③FB：**按主页抓取、不支持关键词**，语言由主页自身决定（SAR、qrc 等阿语页会返回阿语正文），代码侧无需也不能按语言过滤，只做事后 lang 标注与翻译。新增业主词时按「该机构官方发布用什么语言」决定投哪一路，不要一律译成英文。
+**③ 两级判定（复检层，硬约束）**：初筛（命中检索式）后须逐条复检——判「是否轨道行业相关＋是否六区范围内＋是否含可核事实节点」，三者皆过者按账号归属分流：官方账号进项目候选池（遵候选池双闸），个人／运营类进 PART07；不过者弃用并归类计数。**严禁把三类词命中直接当轨道项目成条**（如「交通部」＋「规划」命中但内容实为公路／机场，复检须淘汰）。
+
+**④ 竞品清单（社媒统一 7 家）**：西门子 Siemens／阿尔斯通 Alstom／现代 Rotem Hyundai Rotem／西班牙 CAF／瑞士 Stadler／日立铁路 Hitachi Rail／川崎重工 Kawasaki。竞品官方号与竞品词按此 7 家；只作竞争参照，标「仅作竞争参照」；已核实 handle 沿用【1.5.2】清单，未核实的新竞品号不得凭印象新增，改用竞品关键词覆盖。
 
 **账号纪律**：只用本节列出的已核实账号；新增前须核实官方归属（官网 footer／新闻稿社交栏／Wikidata）；未核实的 handle 抓空不记失败，但漏掉已核实账号属漏抓。
 
-【1.5.1 YouTube 词表（30 组，逐词各跑一次，maxResults=15，结果为并集；30×100=3000 配额单位，日配额 10000 内）】
+【1.5.1 统一三大类词表（多语言对照；权重 英5:西2:葡1:俄2；YT 按组合数、X 按分路、FB 按主页语种构成落地）】
 
-中企 3（zh/en）：CRRC train delivery｜China railway project｜中国 轨道交通 海外
+**类1 机构主体词**
+－ 英语：ministry of transport｜ministry of planning｜ministry of foreign affairs｜ministry of construction｜department of transport｜urban planning authority｜metro company｜metro rail corporation｜railway operator｜rail infrastructure authority｜engineering consultancy｜rail consultancy｜Reuters｜Bloomberg｜Railway Gazette｜International Railway Journal｜Metro Rail News｜Rail Analysis｜Global Railway Review｜Smart Rail World
+－ 西班牙语：Ministerio de Transportes｜Ministerio de Planificación｜Ministerio de Obras Públicas｜metro de｜operador ferroviario｜consultoría ferroviaria｜Agencia EFE｜revista ferroviaria
+－ 葡萄牙语：Ministério dos Transportes｜Ministério do Planejamento｜metrô｜operadora ferroviária｜consultoria ferroviária｜Agência Brasil
+－ 俄语：Минтранс｜Министерство транспорта｜метрополитен｜РЖД｜проектный институт｜ТАСС｜Интерфакс
+－ 阿语补充：وزارة النقل｜الخطوط الحديدية｜السكك الحديدية；中文补充：交通运输部｜规划｜中铁
 
-东南亚 4（id/ms/th/en）：KAI kereta api｜MRT Corp Malaysia｜SRT Thailand รถไฟ｜DOTr railway Philippines
+**类2 轨道专业词**
+－ 英语：railway｜rail｜metro｜light rail｜monorail｜tram｜subway｜APM｜automated people mover｜DRT｜ART｜rail transit｜rolling stock
+－ 西班牙语：ferrocarril｜tren｜metro｜tranvía｜monorriel｜ferrocarril ligero
+－ 葡萄牙语：ferrovia｜trem｜metrô｜VLT｜monotrilho
+－ 俄语：железная дорога｜метро｜трамвай｜монорельс｜железнодорожный транспорт
+－ 阿语补充：سكة حديد｜مترو｜قطار；中文补充：铁路｜地铁｜轻轨｜单轨
 
-中东·北非 7（en＋ar＋fr，2026-11-12 加阿语与北非）：Etihad Rail｜Saudi Arabia Railways｜Qatar Rail Doha Metro｜الاتحاد للقطارات｜الخطوط الحديدية السعودية｜السكك الحديدية المصرية｜SNTF Algérie
+**类3 进度类词**
+－ 英语：tender｜award｜contract signed｜project approved｜planning｜plan｜under construction｜opened｜commissioned｜delivery｜rolling stock order
+－ 西班牙语：licitación｜adjudicación｜contrato｜planificación｜proyecto｜inauguración｜entrega
+－ 葡萄牙语：licitação｜contratação｜planejamento｜projeto｜inauguração｜entrega
+－ 俄语：тендер｜контракт｜проект｜планирование｜строительство｜открытие｜поставка
+－ 阿语补充：مناقصة｜عقد｜تخطيط｜مشروع；中文补充：招标｜中标｜签约｜规划｜开工｜交付
 
-独联体 4（en＋ru/uz/az，2026-11-12 加俄语系）：KTZ Kazakhstan railway｜Казахстанские железные дороги｜Узбекистон темир йўллари｜Azərbaycan Dəmir Yolları
+**竞品词（7 家，各类通用）**：Siemens｜Alstom｜Hyundai Rotem｜CAF｜Stadler｜Hitachi Rail｜Kawasaki（各语种按其官方英文名检索，西语区加 CAF/Talgo 注意 Talgo 不在 7 家清单、仅 CAF）
 
-拉美 5（es＋pt，2026-11-12 加葡语）：Tren Maya｜Trenes Argentinos｜Metro de Bogotá｜Metrô de São Paulo｜CFM Moçambique
+【1.5.2 X 执行（按语言分五路，sort=Latest，按 url 合并去重，按①权重配 maxItems）】
+－ A 主路英语（maxItems=200，不设 tweetLanguage）：类1英文 × 类2英文，叠加类3进度词。
+－ B 西语（tweetLanguage="es"，maxItems=100）：西语类1 × 类2 × 类3。
+－ C 葡语（tweetLanguage="pt"，maxItems=60）：葡语类1 × 类2 × 类3。
+－ D 俄语（tweetLanguage="ru"，maxItems=100）：俄语类1 × 类2 × 类3。
+－ E 阿语补充（tweetLanguage="ar"，maxItems=40）：阿语类1 × 类2 × 类3。
+（B/C/D/E 为空也要跑并在漏斗写原因，不得因 B/C 类旧规跳过；返回中 noResults:true 为空占位项丢弃。五路结果按 url 合并去重后统一走③两级判定。）
+twitterHandles（已核实，沿用不新增）：中企与业主 9＝CRRC_global、ChinaRailways、SARSaudiRailway、QatarRail、RailMinIndia、Marmaraytcdd、PakrailPK、OfficialBMRCL、ktm_berhad；竞品已核实 3＝Alstom、SiemensMobility、HitachiRailENG（对应 Alstom／Siemens／Hitachi Rail）。CAF／Stadler／Kawasaki／Hyundai Rotem 暂无已核实 handle，改用竞品关键词覆盖，不得凭印象新增 handle。原 WabtecCorp、Webuild_Group 因竞品清单调整为 7 家而移除。
 
-非洲 3（fr/en）：ONCF Al Boraq｜Kenya Railways SGR｜Tanzania SGR
+【1.5.3 YouTube 执行】按 1.5.1 三类词多语言组合检索：30 组基准按权重分配（英 15／西 6／葡 3／俄 6）＋阿语／中文补充各 ≤2 组，逐词各跑一次（maxResults=15，publishedAfter/Before 限窗），结果取并集后统一走③两级判定。西语组用「Ministerio de Transportes ferrocarril licitación」式当地词组合，葡语组用「Ministério dos Transportes ferrovia licitação」式，俄语组用「Минтранс железная дорога тендер」式，不得把英文词硬套进非英语组。
 
-南亚·大洋洲 4（en，2026-11-12 加巴基斯坦／孟加拉）：Indian Railways｜Pakistan Railways｜Bangladesh Railway｜Sydney Metro
+【1.5.4 FB 主页清单（按机构类型与语种构成重构；主页抓取＋统一复检）】按主页抓取（不支持关键词），resultsLimit=170，onlyPostsNewerThan=D1；抓到的帖子统一走②三大类词初筛＋③轨道复检，不用旧的分平台词表。主页清单（已核实，不新增未核实页）：
+－ 业主／运营商（按语种尽量覆盖）：EtihadRail、SARSaudiRailway、qrc.official（阿语区）；RailMinIndia、pakrail.gov.pk、RailMinistryBD、BMRCL、mtrhk、smrt.singapore、ktmberhad、keretaapikita、DOTrPH、srt.thailand、duongsatvietnam、ReliKenya、MetroBogota、trenesargentinosop、TrenMayaOficial、efe.chile、mavcsoport（英语／区域）；葡语与俄语业主页暂无已核实主页，不新增，由 X／YT 对应语种路覆盖，并在漏斗注明。
+－ 竞品已核实页：ALSTOM、RollingOnRails（Siemens Mobility 官方页）、global.kawasaki（对应 Alstom／Siemens／Kawasaki 三家）；CAF／Stadler／Hyundai Rotem／Hitachi Rail 的 FB 主页未核实，不新增，改用 X／YT 竞品词覆盖。原 WebuildGroupOfficial 因竞品清单调整移除。
 
-（说明：阿语三组分别对应阿联酋 Etihad Rail、沙特 SAR、埃及国家铁路 ENR（السكك الحديدية المصرية）；SNTF Algérie 为阿尔及利亚国家铁路运输公司法语名，其投资 agency ANESRIF 在 X 主请求覆盖；俄语系三组对应哈萨克 KTZ、乌兹别克、阿塞拜疆；葡语两组对应巴西圣保罗地铁与莫桑比克 CFM；均为中企重点或活跃市场。）
-
-【1.5.2 X 词表与账号（2026-11-12 v2.8 改为**三次独立请求**，sort=Latest，合计 maxItems 340）】
-
-**请求 A｜主请求（maxItems=200，不设 tweetLanguage，英文/法文为主）**
-
-业主 13（2026-11-23 v2.15 加 BMRCL、KTMB，此前 2026-11-12 下午加埃及、阿尔及利亚）：Etihad Rail｜Saudi Arabia Railways｜Qatar Rail｜ONCF｜KAI kereta｜MRT Corp｜Indian Railways｜Kenya Railways｜TCDD｜Egyptian National Railways｜ANESRIF railway｜BMRCL Namma Metro｜KTM Berhad KTMB
-
-阶段词 4（英文通用，专抓招标/投运/规划）：railway tender awarded｜metro line opened｜railway contract signed｜rail project approved
-
-竞品 4：Alstom OR Siemens Mobility order｜Hyundai Rotem OR Hitachi Rail contract｜Wabtec OR Progress Rail order｜Webuild OR Mota-Engil railway
-
-中企 2：CRRC｜China railway project
-
-**请求 B｜阿语（tweetLanguage="ar"，maxItems=80）**：الاتحاد للقطارات｜الخطوط الحديدية السعودية｜قطر للسكك الحديدية｜السكك الحديدية المصرية｜الشركة الوطنية للنقل بالسكك الحديدية
-
-**请求 C｜俄语（tweetLanguage="ru"，maxItems=60）**：КТЖ｜Казахстанские железные дороги｜Узбекские железные дороги
-
-（B、C 的意义：阿语、俄语业主帖在英文主请求里会被英文帖挤出配额，必须按语种单开一路；两路合计 140 条，成本约 $0.06/日。三路结果按 url 合并去重，**不得因 B/C 为空就跳过不跑**，为空须在漏斗里写「该语种窗口内无业主帖」。）
-
-twitterHandles 14 个（全部已核实；2026-11-23 v2.15 由 12 扩至 14，P-006）：中企与业主 9＝CRRC_global、ChinaRailways、SARSaudiRailway、QatarRail、RailMinIndia、Marmaraytcdd、PakrailPK（巴基斯坦铁路）、OfficialBMRCL（班加罗尔地铁 BMRCL 官方，2026-11-23 核实：BMRCL 官方 WhatsApp 频道社媒栏自列 x.com/officialbmrcl，官网 english.bmrc.co.in）、ktm_berhad（马来亚铁路 KTMB 官方，2026-11-23 核实：ktmb.com.my 官方 FAQ PDF 列明）；竞品 5＝Alstom、SiemensMobility、HitachiRailENG、WabtecCorp、Webuild_Group
-
-【1.5.3 FB 主页清单（24 页，resultsLimit=170，onlyPostsNewerThan=D1；2026-11-12 由 21 页扩至 23 页，resultsLimit 150→170 保持每页约 7 条；2026-11-23 v2.15 由 23 页扩至 24 页，P-006）】
-
-业主/运营商 20：EtihadRail ktmberhad keretaapikita DOTrPH srt.thailand duongsatvietnam ReliKenya MetroBogota efe.chile trenesargentinosop TrenMayaOficial smrt.singapore mavcsoport mtrhk SARSaudiRailway qrc.official RailMinIndia pakrail.gov.pk RailMinistryBD BMRCL
-
-竞品 4：ALSTOM RollingOnRails global.kawasaki WebuildGroupOfficial
-
-（BMRCL＝班加罗尔地铁 BMRCL 官方页，2026-11-23 核实：BMRCL 官方 WhatsApp 频道社媒栏自列 facebook.com/BMRCL；KTMB 的 FB 页 ktmberhad 原已在此列，本次仅补其 X 账号；RollingOnRails＝Siemens Mobility 官方页，勿写回 SiemensMobility；SARSaudiRailway＝沙特铁路、qrc.official＝卡塔尔铁路、RailMinIndia＝印度铁道部、pakrail.gov.pk＝巴基斯坦铁路（与官网域名同名的官方页）、RailMinistryBD＝孟加拉铁道部——孟加拉铁路总公司本身无确证官方页，故取其上级部门铁道部，该部为孟加拉铁路项目公告的实际发布口。）
+【1.5.5 个人媒体 Top3（PART07 固定子栏，v2.20 新增，每期必做）】
+－ 个人媒体池＝三平台抓取中「非【1.5.1–1.5.4】已核实官方账号」发布、经②三大类词初筛＋③轨道复检通过、且含事实或观点价值的内容（个人博主／行业观察号／粉丝号等）。
+－ 权重公式（硬约束）：score = 转发数×0.5 + 评论数×0.3 + 点赞数×0.2。阅读量多数平台不返回，不纳入公式；某字段缺失记 0 并在备注注明「互动字段缺失」。
+－ 选取：每日按 score 降序取 Top3，须轨道行业相关；不足 3 条按实有条数输出并注明「候选不足 N 条」，为 0 须写「个人媒体池窗口内无候选」，不得静默略过。
+－ 渲染：PART07 舆情 part-body 内、div.po-list 之后新增固定子栏「个人观点 Top3」；每条含：描述性来源名（遵 v2.16 脱敏，期面不得出现境外平台名或域名）、原文语言 lang、中文摘要（保留事实／观点、金额、里程、时间）、互动三维（转发／评论／点赞）与加权分；原始直链与平台标记只写 items.lang_note 与审计映射表，不进可见面。
+－ 该子栏不计入 details.po 的 32 条计数，也不参与 PO 情感定档；与业主运营类舆情分列，互不覆盖。
 
 **定级与去重**：业主与政府部门官方账号发布的项目事实（招标公告、授标、签约、投运、规划批复）属 T1 一手，作主源定 A；竞品官方账号首发（首车下线、交付仪式、新厂投产、订单官宣）同属 T1，可作 PR 主源并在口径注写「<平台>官方账号首发」，标「仅作竞争参照」；社媒与官网稿并存时取官网稿为佐证源、社媒作首发源，只留一条；社媒条目须标 [YT]/[X]/[FB]，不受地域排除约束（竞品）。
 
@@ -225,17 +231,17 @@ PO 路由：涉及 PO-01~33 项目的社媒信息（2026-11-20 修订：PO-08 �
 
 密码门规范（2026-11-09 定稿、15:20 更新为每日输一次免输，每期必做，适用于本期 index.html/issue 页与重写后的 archive.html）：每个页面必须在 </body> 之前（所有脚本之后）包含统一访问密码门，全部内联，不得外链、不得省略、不得改动常量。结构：<div id="gate" style="position:fixed;inset:0;z-index:99999;background:linear-gradient(135deg,#0b2545,#13396b);display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;"> 内含卡片（🔒 图标、h2「门户已加密」、p「请输入访问密码以查看内容」、<input id="gate-pw" type="password" placeholder="访问密码">、<button id="gate-btn">进入门户</button>、<div id="gate-err"></div>）</div>；其后内联脚本：EXPECTED="f9a082556f5b9a0b162093a6a64fef36956469d0d587e4eee346f43462298bc1"（密码的 SHA-256，严禁在任何输出中写明文密码）、GKEY='portal_unlocked_v3'；免输逻辑（2026-11-09 15:20 用户定稿，每日输一次）：脚本内定义 gateToday()＝new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai'}).format(new Date())（取北京时间当日日期串 YYYY-MM-DD），载入时 localStorage.getItem(GKEY)===gateToday() 则直接 reveal（当日已输过密码，全天免输，跨零点重新要求输入）；输入哈希===EXPECTED 时 localStorage.setItem(GKEY,gateToday()) 并移除遮罩；严禁使用 GTTL 时间戳秒数比对（7 天免输的旧逻辑已废除，严禁回归）。该门块可直接 curl -s https://pzibd.github.io/Global-Rail-Brief/index.html 提取其中 <div id="gate"> 起至其随附 </script> 为止的片段原样复用（推荐，避免手写出错）。
 
-PART07 规范（2026-11-06 v3.13 定稿：外壳改为 details.part#part07 默认收起，与 PART01–06 同款折叠面板；严禁渲染成 15 列宽表格）：PART07 不用 <table>，外壳为 <details class="part" id="part07"><summary><h2>PART07 · 舆情跟踪 <span class="rcount">（32 条 · 状态说明）</span></h2><span class="fold-ind">…展开/收起胶囊…</span></summary><div class="part-body">…</div></details>，无 open 属性（默认收起）。part-body 内结构 = 说明段（p.muted 保留）+ div.po-legend（状态筛选，role="group"）+ div.po-list。po-legend 内胶囊：<button class="lg on" data-f="all" type="button">全部 N</button> + 按实际状态计数（顺序：正面/中性偏正/混合/中性/持平/负面，只列出现的），格式 <button class="lg" data-f="状态类" type="button"><span class="dot" style="background:颜色"></span>标签 n</button>；状态类与颜色映射：pos 正面 #c73a30、poslean 中性偏正 #c96f14、mixed 混合 #c96f14、neutral 中性 #5b6b7e、flat 持平 #7a899b、neg 负面 #1e8e5a。po-list 内每条：<details class="po" data-s="状态类" id="PO编号">（无 open 或带 open）；summary 行 = span.po-id（编号徽标）+ span.po-main（span.po-title 项目名加粗 + span.po-sub 国家 · 区域 · 阶段）+ 可选 span.po-focus（监测重点胶囊）+ span.po-sent s-{状态类}（状态胶囊，文本为完整状态短语如「正面（国家形象/建设承诺）」「持平」）+ span.chev 三角。展开体 div.po-body > div.po-grid（两列网格，gap:2px 22px），字段行 .po-row（span.pl 标签 62px + span.pv 值）：短字段两列并排——金额、定级、日期；wide 类跨两列——近期动态、下一节点、主来源、佐证来源、备注；URL 必须转成 <a href="真实URL" target="_blank" rel="noopener">（显示文本超 64 字符截断加…），值为「—」的字段整行跳过不渲染；全部字段为空时展开体可为空。PO 条目默认展开规则：正面/中性偏正/混合/负面带 open，中性/持平不带。po CSS 与筛选脚本必须内联（不得外链）：CSS 复用固定链接当前线上页面中的 .po-legend/.po-list/details.po/.po-id/.po-main/.po-title/.po-sub/.po-focus/.po-sent/.s-pos/.s-poslean/.s-mixed/.s-neutral/.s-flat/.s-neg/.chev/.po-body/.po-grid/.po-row/.pl/.pv/.po-hidden 全套样式；筛选脚本（放在密码门之前）：po-legend 点击后按 data-f 切换 .lg.on 高亮并对每个 details.po 按 data-s 匹配切换 po-hidden（f=all 时全部显示），脚本需带 data-bind 防重复绑定。PO 条目内的项目名 po-title 允许加粗，不受卡片加粗铁律限制（铁律只约束 PART01–06 卡片的 12 行表）。
+PART07 规范（2026-11-06 v3.13 定稿：外壳改为 details.part#part07 默认收起，与 PART01–06 同款折叠面板；严禁渲染成 15 列宽表格）：PART07 不用 <table>，外壳为 <details class="part" id="part07"><summary><h2>PART07 · 舆情跟踪 <span class="rcount">（32 条 · 状态说明）</span></h2><span class="fold-ind">…展开/收起胶囊…</span></summary><div class="part-body">…</div></details>，无 open 属性（默认收起）。part-body 内结构 = 说明段（p.muted 保留）+ div.po-legend（状态筛选，role="group"）+ div.po-list。po-legend 内胶囊：<button class="lg on" data-f="all" type="button">全部 N</button> + 按实际状态计数（顺序：正面/中性偏正/混合/中性/持平/负面，只列出现的），格式 <button class="lg" data-f="状态类" type="button"><span class="dot" style="background:颜色"></span>标签 n</button>；状态类与颜色映射：pos 正面 #c73a30、poslean 中性偏正 #c96f14、mixed 混合 #c96f14、neutral 中性 #5b6b7e、flat 持平 #7a899b、neg 负面 #1e8e5a。po-list 内每条：<details class="po" data-s="状态类" id="PO编号">（无 open 或带 open）；summary 行 = span.po-id（编号徽标）+ span.po-main（span.po-title 项目名加粗 + span.po-sub 国家 · 区域 · 阶段）+ 可选 span.po-focus（监测重点胶囊）+ span.po-sent s-{状态类}（状态胶囊，文本为完整状态短语如「正面（国家形象/建设承诺）」「持平」）+ span.chev 三角。展开体 div.po-body > div.po-grid（两列网格，gap:2px 22px），字段行 .po-row（span.pl 标签 62px + span.pv 值）：短字段两列并排——金额、定级、日期；wide 类跨两列——近期动态、下一节点、主来源、佐证来源、备注；URL 必须转成 <a href="真实URL" target="_blank" rel="noopener">（显示文本超 64 字符截断加…），值为「—」的字段整行跳过不渲染；全部字段为空时展开体可为空。PO 条目默认展开规则：正面/中性偏正/混合/负面带 open，中性/持平不带。po CSS 与筛选脚本必须内联（不得外链）：CSS 复用固定链接当前线上页面中的 .po-legend/.po-list/details.po/.po-id/.po-main/.po-title/.po-sub/.po-focus/.po-sent/.s-pos/.s-poslean/.s-mixed/.s-neutral/.s-flat/.s-neg/.chev/.po-body/.po-grid/.po-row/.pl/.pv/.po-hidden 全套样式；筛选脚本（放在密码门之前）：po-legend 点击后按 data-f 切换 .lg.on 高亮并对每个 details.po 按 data-s 匹配切换 po-hidden（f=all 时全部显示），脚本需带 data-bind 防重复绑定。PO 条目内的项目名 po-title 允许加粗，不受卡片加粗铁律限制（铁律只约束 PART01–06 卡片的 12 行表）。**个人观点 Top3 子栏（v2.20 新增，每期必做）**：div.po-list 之后渲染固定子栏，结构为 <div class="po-top3"><h3>个人观点 Top3</h3> + 3 条 <div class="pt3-item">（不足按实有条数）；每条含描述性来源名（脱敏，不出现境外平台名／域名）、原文语言 lang、中文摘要（含事实／观点与金额里程时间）、互动三维与加权分（转发×0.5＋评论×0.3＋点赞×0.2，缺失字段记 0 并注明）；CSS 内联，样式与 PART07 现有小字一致；该子栏不计入 details.po 计数、不参与 PO 定档；为 0 时渲染一行「个人媒体池窗口内无候选」。
 
 锚点规则（每期必做）：每张卡片 div 加 id=条目编号（纯编号、不带后缀与空格）；CSS 含 html{scroll-behavior:smooth}、details.part 与 .card 的 scroll-margin-top、.jump 链接样式（v3.12：无按区速查表，卡片编号仅供搜索/目录定位跳转）。
 
-硬校验：①页面 section 数==1（仅 overview；严禁出现 section#schema、「二、编号说明」独立板块、section#quick 按区速查或任何「一、/二、/三、」中文序号标题）+ details.part 数==7（part01–part07）、卡片数==本期条目数；②每张卡片 id 与条目编号一一对应、全部跳转锚点有目标无死链；③PART07 为 details.part 折叠面板内嵌可展开舆情列表（v3.13）：details.part#part07 存在且不带 open（默认收起）、summary 含 h2 与 rcount 徽标；div.po-legend 存在且含「全部 N」胶囊、details.po 恰 32 个且 id 与 PO 编号一一对应（PO-08 已移除；PO-05/06/07 为机会跟踪·未签约态，PO-26~31 为官方表新增、PO-32/33 为历史项目补录）、每个 summary 含 po-id/po-title/po-sent、状态胶囊类名与文本一致、色带按标准色板（2026-11-16 统一定稿，全部往期已按此校准）：details.po[data-s=…] 左缘色带与 .s-* 状态徽标必须同色——正面 pos=#c73a30、中性偏正 poslean 与混合 mixed=#c96f14、中性 neutral=#1b6ec2（门户蓝，严禁使用与持平接近的灰色，"有动态的条目必须一眼可辨"）、持平 flat=#7a899b、负面 neg=#1e8e5a；非持平条目带 open、来源字段为真实 <a> 超链接；全篇不得出现旧式 15 列宽舆情表（<table> 含 monitor_focus/sentiment 或中文表头「监测重点」即为不合格）；④台账列数与线上基线 CSV 实际列数一致（不擅自增删列）；⑤YL 代号零泄漏，grep 零命中才放行；⑥禁止句式跟随原文洗稿；⑦页头三要素齐全（page-nav 双胶囊、rd-header 仅监测窗口、rd-toc 目录条 8 链无死链——不含编号说明与按区速查）；监测窗口格式固定为「监测窗口：YYYY-MM-DD 00:00 ~ YYYY-MM-DD 00:00」（D−1 至 D 全天），严禁附加时区偏移标记（如 (+0800)、（+08:00）、UTC+8），也不得使用「(D-1) 00:00」「11-06 全天（D-1）」等非标准简写（2026-11-17 统一定稿，全部往期已按此清理）；分区落位与计数（2026-11-17 修订 v2：港澳台改归东亚，原「归跨区域区」作废）：港澳台（中国香港/中国澳门/中国台湾）条目必须归 PART01（区名「东亚·东南亚」），卡片「区域/国家/城市」行必须写「东亚 / 中国香港|中国澳门|中国台湾 / …」，严禁写「跨区域 / …」或「东南亚 / …」等矛盾区域行；PART01 的 h2 标题必须为「PART01 · 东亚·东南亚」，rd-toc 目录链接文字同步为「东亚·东南亚」；各分区 summary 的 rcount 徽标数必须等于该分区实际卡片数，总览句的区域分布必须与实际一致；巡检/补录在既有页面上增删卡片后，同样必须重算 rcount、总览句并保持落区正确；容器完整性（2026-11-17 新增）：严禁把页面包裹容器 div.wrap 提前闭合（当日事故：wrap 在 PART01 后被截断，PART02 起全部脱离容器失去白卡样式变成通栏扁条），成稿后必须校验 wrap 的闭合点位于 PART07 的 </details> 之后、且各 details.part 内 div 净额为 0；⑧无页脚（2026-11-09 v3.17）：全篇零 <footer> 标签、零「云端官方发布」「固定公开链接」字样页脚行（出现即为旧版式残留，不合格）；每张卡片 12 行标签齐全、行序正确、无分隔空行，「内容」为 100–200 字事实摘要（只搬运不评价）且该行带 r-content、内含 2–4 个 <strong>；除该行外其余 11 行（区域/阶段/资讯/相关方/关键词/进度·时间/竞品·交叉/主源/佐证源/置信度/语种备注）必须零 <strong>（非内容行出现任何加粗即不合格，v3.16 定稿；统计时用 <strong[ >] 宽松匹配，精确 <strong> 会漏判），加粗样式为黑色（.frow .fv strong{font-weight:700;color:#111}，不得用深蓝 #0b3f7d），主源/佐证源/置信度/语种备注四行带 r-meta 小字样式，「主源」必须含至少 1 个真实超链接、「关键词」3–5 个；⑨七个分区均为 details.part、summary 内 h2 与条数徽标完整、全部默认收起（标签不带 open 属性，v3.13）且点击/锚点跳转/搜索定位可正常展开、卡片与 po-list 全部在对应 part-body 内且折叠后布局不错乱、无锚点死链；⑩顶部搜索条（v3.9）：id="srch" 存在且位于 rd-header 与 rd-toc 之间，.srch-input/.srch-panel/.srch-box/.srch-ico 齐全，页面内联搜索 CSS（.srch-box 样式）与内联搜索脚本（含 getElementById('srch')），CSS/JS 均不得以外链 <link>/<script src> 引用，搜索条缺失或外链引用报异常；⑪一句话总览（v3.14）与编号说明（v3.15）：div.overview 为 40–120 字单句、只含新增条数与区域分布（不含条目编号/金额/来源等级/回溯标注/社媒统计），总览区无「定级说明」图例；p.schema-note 小字存在于 div.overview 之后（12px 灰字、CT/RW/PL/PR/PO 五条以分号相连、无 <table>），section#schema 与「二、编号说明」残留即不合格；⑫期号（2026-11-09 重编号）：h1 期号必须按第1期=2026-11-04 计算，归档页与检索索引中的历史期号必须与本条一致，不得出现 2026-10-26 起算的期号（如第10–16期）；⑬密码门（2026-11-09，含 15:20 每日免输更新）：成稿页面含 id="gate"、input#gate-pw、button#gate-btn、EXPECTED="f9a082556f5b9a0b162093a6a64fef36956469d0d587e4eee346f43462298bc1"、GKEY='portal_unlocked_v3'、每日免输逻辑（脚本含 gateToday 与 'Asia/Shanghai' 当日日期比对）六要素，缺失任一或常量被改动（尤其不得出现 GTTL=7*24*3600*1000 的 7 天免输旧逻辑）即不合格；全篇不得出现旧密码哈希 4033ee5a 开头的值，不得出现明文密码；⑭信源合规（2026-11-10 新增、2026-11-12 扩展）：逐张卡片检查主源 URL 域名——出现 mp.weixin.qq.com（企业自有官方账号首发且备注注明者除外）、10jqka.com.cn、qq.com/rain、sina.com.cn 转载页、seetao.com / seetaoa.com、sohu.com、163.com 的，即为不合格，必须溯源至原发布页或降 C；聚合站/公众号仅可出现在「佐证源/语种备注」并标「线索源：xx（已溯源）」。复核方法：grep 全篇统计上述域名在主源行中的命中数，应为 0（企业自有官方账号 ≤1 条且备注「企业官方首发」）。
+硬校验：①页面 section 数==1（仅 overview；严禁出现 section#schema、「二、编号说明」独立板块、section#quick 按区速查或任何「一、/二、/三、」中文序号标题）+ details.part 数==7（part01–part07）、卡片数==本期条目数；②每张卡片 id 与条目编号一一对应、全部跳转锚点有目标无死链；③PART07 为 details.part 折叠面板内嵌可展开舆情列表（v3.13）：details.part#part07 存在且不带 open（默认收起）、summary 含 h2 与 rcount 徽标；div.po-legend 存在且含「全部 N」胶囊、details.po 恰 32 个且 id 与 PO 编号一一对应、div.po-top3 个人观点子栏存在（Top3 条目 ≤3 且带加权分，为 0 有说明）（PO-08 已移除；PO-05/06/07 为机会跟踪·未签约态，PO-26~31 为官方表新增、PO-32/33 为历史项目补录）、每个 summary 含 po-id/po-title/po-sent、状态胶囊类名与文本一致、色带按标准色板（2026-11-16 统一定稿，全部往期已按此校准）：details.po[data-s=…] 左缘色带与 .s-* 状态徽标必须同色——正面 pos=#c73a30、中性偏正 poslean 与混合 mixed=#c96f14、中性 neutral=#1b6ec2（门户蓝，严禁使用与持平接近的灰色，"有动态的条目必须一眼可辨"）、持平 flat=#7a899b、负面 neg=#1e8e5a；非持平条目带 open、来源字段为真实 <a> 超链接；全篇不得出现旧式 15 列宽舆情表（<table> 含 monitor_focus/sentiment 或中文表头「监测重点」即为不合格）；④台账列数与线上基线 CSV 实际列数一致（不擅自增删列）；⑤YL 代号零泄漏，grep 零命中才放行；⑥禁止句式跟随原文洗稿；⑦页头三要素齐全（page-nav 双胶囊、rd-header 仅监测窗口、rd-toc 目录条 8 链无死链——不含编号说明与按区速查）；监测窗口格式固定为「监测窗口：YYYY-MM-DD 00:00 ~ YYYY-MM-DD 00:00」（D−1 至 D 全天），严禁附加时区偏移标记（如 (+0800)、（+08:00）、UTC+8），也不得使用「(D-1) 00:00」「11-06 全天（D-1）」等非标准简写（2026-11-17 统一定稿，全部往期已按此清理）；分区落位与计数（2026-11-17 修订 v2：港澳台改归东亚，原「归跨区域区」作废）：港澳台（中国香港/中国澳门/中国台湾）条目必须归 PART01（区名「东亚·东南亚」），卡片「区域/国家/城市」行必须写「东亚 / 中国香港|中国澳门|中国台湾 / …」，严禁写「跨区域 / …」或「东南亚 / …」等矛盾区域行；PART01 的 h2 标题必须为「PART01 · 东亚·东南亚」，rd-toc 目录链接文字同步为「东亚·东南亚」；各分区 summary 的 rcount 徽标数必须等于该分区实际卡片数，总览句的区域分布必须与实际一致；巡检/补录在既有页面上增删卡片后，同样必须重算 rcount、总览句并保持落区正确；容器完整性（2026-11-17 新增）：严禁把页面包裹容器 div.wrap 提前闭合（当日事故：wrap 在 PART01 后被截断，PART02 起全部脱离容器失去白卡样式变成通栏扁条），成稿后必须校验 wrap 的闭合点位于 PART07 的 </details> 之后、且各 details.part 内 div 净额为 0；⑧无页脚（2026-11-09 v3.17）：全篇零 <footer> 标签、零「云端官方发布」「固定公开链接」字样页脚行（出现即为旧版式残留，不合格）；每张卡片 12 行标签齐全、行序正确、无分隔空行，「内容」为 100–200 字事实摘要（只搬运不评价）且该行带 r-content、内含 2–4 个 <strong>；除该行外其余 11 行（区域/阶段/资讯/相关方/关键词/进度·时间/竞品·交叉/主源/佐证源/置信度/语种备注）必须零 <strong>（非内容行出现任何加粗即不合格，v3.16 定稿；统计时用 <strong[ >] 宽松匹配，精确 <strong> 会漏判），加粗样式为黑色（.frow .fv strong{font-weight:700;color:#111}，不得用深蓝 #0b3f7d），主源/佐证源/置信度/语种备注四行带 r-meta 小字样式，「主源」必须含至少 1 个真实超链接、「关键词」3–5 个；⑨七个分区均为 details.part、summary 内 h2 与条数徽标完整、全部默认收起（标签不带 open 属性，v3.13）且点击/锚点跳转/搜索定位可正常展开、卡片与 po-list 全部在对应 part-body 内且折叠后布局不错乱、无锚点死链；⑩顶部搜索条（v3.9）：id="srch" 存在且位于 rd-header 与 rd-toc 之间，.srch-input/.srch-panel/.srch-box/.srch-ico 齐全，页面内联搜索 CSS（.srch-box 样式）与内联搜索脚本（含 getElementById('srch')），CSS/JS 均不得以外链 <link>/<script src> 引用，搜索条缺失或外链引用报异常；⑪一句话总览（v3.14）与编号说明（v3.15）：div.overview 为 40–120 字单句、只含新增条数与区域分布（不含条目编号/金额/来源等级/回溯标注/社媒统计），总览区无「定级说明」图例；p.schema-note 小字存在于 div.overview 之后（12px 灰字、CT/RW/PL/PR/PO 五条以分号相连、无 <table>），section#schema 与「二、编号说明」残留即不合格；⑫期号（2026-11-09 重编号）：h1 期号必须按第1期=2026-11-04 计算，归档页与检索索引中的历史期号必须与本条一致，不得出现 2026-10-26 起算的期号（如第10–16期）；⑬密码门（2026-11-09，含 15:20 每日免输更新）：成稿页面含 id="gate"、input#gate-pw、button#gate-btn、EXPECTED="f9a082556f5b9a0b162093a6a64fef36956469d0d587e4eee346f43462298bc1"、GKEY='portal_unlocked_v3'、每日免输逻辑（脚本含 gateToday 与 'Asia/Shanghai' 当日日期比对）六要素，缺失任一或常量被改动（尤其不得出现 GTTL=7*24*3600*1000 的 7 天免输旧逻辑）即不合格；全篇不得出现旧密码哈希 4033ee5a 开头的值，不得出现明文密码；⑭信源合规（2026-11-10 新增、2026-11-12 扩展）：逐张卡片检查主源 URL 域名——出现 mp.weixin.qq.com（企业自有官方账号首发且备注注明者除外）、10jqka.com.cn、qq.com/rain、sina.com.cn 转载页、seetao.com / seetaoa.com、sohu.com、163.com 的，即为不合格，必须溯源至原发布页或降 C；聚合站/公众号仅可出现在「佐证源/语种备注」并标「线索源：xx（已溯源）」。复核方法：grep 全篇统计上述域名在主源行中的命中数，应为 0（企业自有官方账号 ≤1 条且备注「企业官方首发」）。
 
 ⑮台账完整性（2026-11-12 新增，防重复与丢数）：出刊前必须校验 items 台账覆盖全部在架期——按 issue_date 分组，上一期（DATE−1 且当期有出刊）必须存在记录、且组数 ≥ 归档页期数；若历史期整段缺失（如仅剩早期旧期 + 当日），判定台账被覆写成残缺版本，须先用 search-index.json 与归档期面重建历史记录、合并后再出刊，否则去重失效会导致跨期重复条目。每期写入后校验：总条数 == 上期总条数 + 本期新增数，且本期条目 id 不与任何历史 id 复用。
 
 ⑯漏抓对账（2026-11-12 v2.4）：收尾必须含「对账」行（扫描 M 条／补录 k 条／未收 j 条及原因分类）；用户或外部日刊给出的具体线索必须逐条给出已收/未收结论，确认漏抓未在当期补齐即不合格。
 
-⑰竞品监测（2026-11-12 v2.5，v2.6 扩展至社媒，v2.7 改为业主视角配比）：收尾必须含「竞品覆盖」行；每期须能出示【2.6①】四组竞品至少各 1 组定向检索的执行痕迹（检索词+结果），PR 条目为 0 且未说明原因即不合格；竞品条目被标注为「仅作竞争参照」后方可入刊；**社媒须出示三平台完整执行痕迹——YouTube 跑满【1.5.1】30 组词（中企 3 组、业主 ≥14 组、竞品 ≥5 组）、X 跑满【1.5.2】23 条 searchTerms＋三次请求（主/阿语/俄语）与 14 个 handles、FB 覆盖【1.5.3】24 页（resultsLimit=170）；任一平台缺跑、某区域业主词未执行、或采集为 0 且未按零值说明给出原因，均判不合格；中企词超过 3 组（把社媒做成中企战报）同样不合格**。
+⑰竞品监测（2026-11-12 v2.5，v2.6 扩展至社媒，v2.7 改为业主视角配比）：收尾必须含「竞品覆盖」行；每期须能出示【2.6①】四组竞品至少各 1 组定向检索的执行痕迹（检索词+结果），PR 条目为 0 且未说明原因即不合格；竞品条目被标注为「仅作竞争参照」后方可入刊；**社媒须出示三平台统一规则完整执行痕迹——语言权重英:西:葡:俄=5:2:1:2（出示各语种检索组数／X 各路 maxItems，比例不符即不合格）；三大类词（类1机构／类2轨道／类3进度）多语言词表完整执行，YouTube 跑满 30 组基准＋阿中补充、X 跑满五路（英/西/葡/俄/阿）＋已核实 handles、FB 按重构主页清单抓取（resultsLimit=170）并注明语种覆盖缺口；竞品按 7 家（Siemens/Alstom/Hyundai Rotem/CAF/Stadler/Hitachi Rail/Kawasaki）覆盖；个人媒体 Top3 子栏存在且按转发×0.5＋评论×0.3＋点赞×0.2 取前 3（不足或为 0 须写明原因）；任一平台缺跑、某语种路未执行、初筛后未做轨道复检、或采集为 0 且未按零值说明给出原因，均判不合格**。
 
 ⑱**凭据自检（2026-11-13 新增，防社媒静默断供）**：进入【1.5】前先验凭据——`curl -s -o /dev/null -w "%{http_code}" "https://api.apify.com/v2/users/me?token=$APIFY_TOKEN"` 必须为 200；返回 401/403 即判凭据失效，立即在 state 写 `social_states.X=error(401)`、note 声明「社媒数据缺失」，并中止出刊或按降级声明出刊，**严禁把采集失败写成 X=0／窗口内无帖**。YouTube 同理：search.list 返回 error 时记 `error(原因)`，只有 HTTP 200 且结构合法才可记 noResults。提示词中的凭据段是唯一写入点，任何提示词重写都必须原样保留 APIFY_TOKEN／YT_API_KEY，不得回退旧值。
 
@@ -272,7 +278,7 @@ PART07 规范（2026-11-06 v3.13 定稿：外壳改为 details.part#part07 默�
 
 
 
-【6 收尾】打印期号/窗口/新增id/社媒各源条数（含 FB 各主页条数、X 各官方号条数）/固定链接 + "ok":true；并按【2】输出「信源构成」一行；再按【2.5】输出「对账」一行：扫描 M 条／补录 k 条／未收 j 条（旧闻 a、重复 b、区域 c、无实质 d）。再按【2.6】输出「竞品覆盖」一行：本期竞品 x 条（欧洲 a／日韩 b／北美 c／承包咨询 d），覆盖厂商名单；其中社媒一手来源 s 条（YT y1／X x1／FB f1），业主或政府部门官方账号来源 b 条；为 0 须写原因。失败重试≤3，仍失败必须明确报错。发布管线为云端明文页面节点，不采用加密标准。
+【6 收尾】打印期号/窗口/新增id/社媒各源条数（含 FB 各主页条数、X 各官方号条数）/固定链接 + "ok":true；并按【2】输出「信源构成」一行；再按【2.5】输出「对账」一行：扫描 M 条／补录 k 条／未收 j 条（旧闻 a、重复 b、区域 c、无实质 d）。再按【2.6】输出「竞品覆盖」一行：本期竞品 x 条（欧洲 a／日韩 b／北美 c／承包咨询 d），覆盖厂商名单（社媒侧按【1.5】7 家：Siemens/Alstom/Hyundai Rotem/CAF/Stadler/Hitachi Rail/Kawasaki）；其中社媒一手来源 s 条（YT y1／X x1／FB f1），业主或政府部门官方账号来源 b 条；为 0 须写原因。再按【1.5.5】输出「个人观点 Top3」一行：入选 n 条（按加权分降序，列转发/评论/点赞与得分），为 0 须写原因。失败重试≤3，仍失败必须明确报错。发布管线为云端明文页面节点，不采用加密标准。
 
 
 
@@ -282,7 +288,7 @@ PART07 规范（2026-11-06 v3.13 定稿：外壳改为 details.part#part07 默�
 
 弃用必须归类计数，严禁静默丢弃。在【6】收尾输出末尾追加一段「社媒漏斗」：
 
-社媒漏斗：采集 FB n1 / X n2 / YT n3 条（X 三路拆分：主请求 m1／阿语 m2／俄语 m3）；语种分布 ar a1、ru a2、pt a3、id a4、th a5、es a6、ms a7、vi a8、zh a9、en a10、其他 a11；采用 舆情 aa 条、条目 bb 条；弃用 cc 条（节日贺帖 x、企业形象与招聘 y、旅游与活动推广 z、无实质事实 w、重复 v）；采用编号：CT-xx、RW-xx、PO-xx。
+社媒漏斗：采集 FB n1 / X n2 / YT n3 条（X 五路拆分：英 m1／西 m2／葡 m3／俄 m4／阿 m5；语言权重 5:2:1:2 须核对实际组数）；语种分布 en a1、es a2、pt a3、ru a4（四语为主）、ar a5、zh a6、id a7、th a8、ms a9、vi a10、其他 a11；采用 舆情 aa 条、条目 bb 条、个人观点 Top3 cc1 条；弃用 cc 条（节日贺帖 x、企业形象与招聘 y、旅游与活动推广 z、非轨道行业复检淘汰 r、无实质事实 w、重复 v）；采用编号：CT-xx、RW-xx、PO-xx。
 
 （语种分布按 social.json 的 lang 字段统计，不得凭印象填；阿语、俄语两路产出为 0 时须注明「该语种窗口内无业主帖」，不得省略该字段。）
 

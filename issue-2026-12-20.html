@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+
+<meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport">
+
+<title>轨道出海日报 第47期</title>
+
+<style>
+
+
+
+
+
+:root{--blue:#0a4ea3;--blue-d:#0b3d6b;--blue-l:#0b5fa5;--ink:#16202e;--mut:#5b6b7e;--line:#e8eef6;}
+
+*{box-sizing:border-box;}
+
+html{scroll-behavior:smooth;}
+
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#eef2f7;color:var(--ink);line-height:1.6;}
+
+.wrap{max-width:920px;margin:0 auto;padding:18px 16px 40px;}
+
+.page-nav{display:flex;justify-content:flex-end;gap:10px;margin-bottom:12px;}
+
+.nav-current{background:#0b2545;color:#fff;padding:7px 16px;border-radius:20px;font-size:13px;font-weight:600;text-decoration:none;}
+
+.nav-arch{background:#eef1f6;color:#42556e;border:1px solid #d5dde8;padding:7px 16px;border-radius:20px;font-size:13px;font-weight:600;text-decoration:none;}
+
+header.rd-header{background:linear-gradient(135deg,#0b3d6b,#0b5fa5);border-radius:14px;padding:22px 24px;color:#fff;box-shadow:0 8px 24px rgba(11,61,107,.25);}
+
+header.rd-header h1{margin:0;font-size:25px;font-weight:800;letter-spacing:.5px;}
+
+.rd-header .rd-date{font-size:14px;font-weight:400;opacity:.85;margin-left:8px;}
+
+.rd-sub{margin:8px 0 0;font-size:14px;opacity:.92;}
+
+.rd-meta{margin:10px 0 0;font-size:12.5px;opacity:.82;}
+
+.srch srch-page,.srch-page{margin:14px 0 0;}
+
+.srch-in{max-width:920px;}
+
+.srch-box{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #d5dde8;border-radius:12px;padding:9px 12px;box-shadow:0 2px 8px rgba(11,61,107,.06);}
+
+.srch-ico{width:18px;height:18px;color:#5b6b7e;flex:none;}
+
+.srch-input{flex:1;border:none;outline:none;font-size:14px;background:transparent;color:#16202e;}
+
+.srch-clear{border:none;background:#eef1f6;color:#5b6b7e;width:24px;height:24px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;}
+
+.srch-kbd{font-size:11px;color:#9aa7b6;border:1px solid #d5dde8;border-radius:4px;padding:1px 6px;}
+
+.srch-panel{margin-top:6px;background:#fff;border:1px solid #d5dde8;border-radius:10px;max-height:320px;overflow:auto;display:none;}
+
+.srch-panel.show{display:block;}
+
+.srch-panel .srch-it{padding:9px 12px;border-bottom:1px solid #eef2f7;cursor:pointer;}
+
+.srch-panel .srch-it:hover{background:#f3f8ff;}
+
+.srch-panel .srch-it b{color:#0a4ea3;}
+
+.rd-toc{background:#fff;border:1px solid #d5dde8;border-radius:12px;padding:11px 16px;margin:14px 0 0;font-size:13.5px;}
+
+.rd-toc b{color:#42556e;margin-right:6px;}
+
+.rd-toc a{color:#0a4ea3;text-decoration:none;margin:0 9px 0 0;white-space:nowrap;}
+
+.rd-toc a:hover{text-decoration:underline;}
+
+section#overview{margin:18px 0 0;}
+
+.overview{background:#fff;border:1px solid #d5dde8;border-left:5px solid var(--blue);border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.8;color:#16202e;}
+
+.schema-note{font-size:12px;color:#5b6b7e;margin:10px 0 0;line-height:1.7;}
+
+details.part{margin:20px 0 0;scroll-margin-top:14px;}
+
+details.part>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#f5f9fe,#eaf1fa);border:1px solid #dbe6f4;border-left:5px solid #0a4ea3;border-radius:10px;padding:11px 16px;user-select:none;}
+
+summary:hover{background:#e4edfa;border-color:#c6d8ee;}
+
+summary::-webkit-details-marker{display:none;}
+
+summary::marker{content:"";}
+
+summary h2{margin:0;padding:0;border:none;flex:1;font-size:19px;line-height:1.45;color:#0a4ea3;font-weight:700;}
+
+.rcount{font-size:13px;font-weight:400;color:#5b6b7e;}
+
+.fold-ind{display:flex;align-items:center;gap:6px;font-size:12.5px;color:#42556e;background:#fff;border:1px solid #d5dde8;border-radius:14px;padding:2px 11px;white-space:nowrap;}
+
+.chev{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #42556e;transition:transform .2s;}
+
+details.part[open] .chev{transform:rotate(180deg);}
+
+.fi-open{display:inline;}.fi-close{display:none;}
+
+details.part[open] .fi-open{display:none;}details.part[open] .fi-close{display:inline;}
+
+details.part[open]>summary{border-bottom-left-radius:0;border-bottom-right-radius:0;}
+
+.part-body{padding-top:10px;}
+
+.card{background:#fff;border:1px solid #e3ebf5;border-radius:10px;margin:0 0 12px;overflow:hidden;scroll-margin-top:14px;}
+
+.chead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:linear-gradient(90deg,#eaf1fb,#f6f9fe);border-bottom:1px solid #e3ebf5;padding:9px 14px;}
+
+.cid{font-weight:800;color:#0a4ea3;font-size:14px;}
+
+.ccat{font-size:11px;background:#0a4ea3;color:#fff;padding:1px 8px;border-radius:10px;}
+
+.ctitle{font-size:14px;font-weight:600;color:#16202e;flex:1;min-width:200px;}
+
+.cbadge{font-size:11.5px;color:#42556e;background:#eef3fb;border:1px solid #dbe6f4;border-radius:10px;padding:1px 9px;}
+
+.frow{display:flex;border-bottom:1px solid #e8eef6;}
+
+.frow:last-child{border-bottom:none;}
+
+.fl{flex:0 0 108px;background:#eef3fb;color:#42556e;font-size:12.5px;padding:6px 10px;border-right:1px solid #e4ebf5;}
+
+.fv{flex:1;padding:6px 12px;font-size:13px;line-height:1.55;}
+
+.fv a{color:#0a4ea3;text-decoration:none;border-bottom:1px dotted #9db8d4;}
+
+.fv a:hover{color:#0b3d6b;border-bottom-color:#0b3d6b;}
+
+.frow.r-content .fv{padding:9px 14px;font-size:13.5px;line-height:1.78;min-height:72px;text-align:justify;}
+
+.frow .fv strong{font-weight:700;color:#111;}
+
+.frow.r-meta .fl{font-size:12px;}
+
+.frow.r-meta .fv{font-size:12px;line-height:1.45;color:#3d4a5c;padding:5px 12px;}
+
+.empty{color:#8b99a8;font-size:13.5px;padding:14px 4px;}
+
+.jump{color:#0a4ea3;}
+
+muted,.muted{color:#8b99a8;}
+
+p.muted{font-size:13px;color:#5b6b7e;line-height:1.7;margin:0 0 12px;}
+
+.po-legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;}
+
+.po-legend .lg{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #d5dde8;border-radius:16px;padding:5px 13px;font-size:12.5px;color:#42556e;cursor:pointer;}
+
+.po-legend .lg.on{background:#0b2545;color:#fff;border-color:#0b2545;}
+
+.po-legend .dot{width:9px;height:9px;border-radius:50%;display:inline-block;}
+
+.po-list{display:flex;flex-direction:column;gap:10px;}
+
+details.po{background:#fff;border:1px solid #e3ebf5;border-left:4px solid #7a899b;border-radius:9px;overflow:hidden;}
+
+details.po[data-s="pos"]{border-left-color:#c73a30;}
+
+details.po[data-s="poslean"]{border-left-color:#c96f14;}
+
+details.po[data-s="mixed"]{border-left-color:#c96f14;}
+
+details.po[data-s="neutral"]{border-left-color:#1b6ec2;}
+
+details.po[data-s="flat"]{border-left-color:#7a899b;}
+
+details.po[data-s="neg"]{border-left-color:#1e8e5a;}
+
+details.po>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#fafcff;}
+
+details.po>summary::-webkit-details-marker{display:none;}
+
+.po-id{font-weight:800;color:#0a4ea3;font-size:13px;background:#eaf1fb;border-radius:6px;padding:2px 8px;}
+
+.po-main{flex:1;min-width:0;}
+
+.po-title{font-weight:700;font-size:14px;color:#16202e;}
+
+.po-sub{display:block;font-size:11.5px;color:#5b6b7e;margin-top:2px;}
+
+.po-focus{font-size:11px;color:#42556e;background:#fff4e6;border:1px solid #f0d9b5;border-radius:10px;padding:1px 9px;}
+
+.po-sent{font-size:11.5px;font-weight:700;color:#fff;border-radius:10px;padding:2px 10px;white-space:nowrap;}
+
+.s-pos{background:#c73a30;}.s-poslean{background:#c96f14;}.s-mixed{background:#c96f14;}.s-neutral{background:#1b6ec2;}.s-flat{background:#7a899b;}.s-neg{background:#1e8e5a;}
+
+details.po .chev{margin-left:4px;}
+
+.po-body{padding:6px 14px 12px;}
+
+.po-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 22px;}
+
+.po-row{display:flex;gap:8px;padding:5px 0;border-bottom:1px dashed #eef2f7;font-size:12.5px;}
+
+.po-row.wide{grid-column:1 / -1;}
+
+.po-row .pl{flex:0 0 62px;color:#5b6b7e;}
+
+.po-row .pv{flex:1;color:#3d4a5c;}
+
+.po-row .pv a{color:#0a4ea3;text-decoration:none;border-bottom:1px dotted #9db8d4;}
+
+.po-hidden{display:none;}
+
+
+
+/* ---- 站内搜索（顶部检索条） ---- */
+
+.srch{font-family:inherit;color:#16202b}
+
+.srch-in{position:relative}
+
+.srch-box{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #dbe3ec;
+
+  border-radius:12px;padding:0 12px 0 14px;height:46px;box-shadow:0 1px 2px rgba(11,37,69,.05);
+
+  transition:border-color .15s,box-shadow .15s}
+
+.srch-box:focus-within{border-color:#0b5fa5;box-shadow:0 0 0 3px rgba(11,95,165,.10)}
+
+.srch-ico{flex:0 0 18px;width:18px;height:18px;color:#8a99a8}
+
+.srch-input{flex:1;min-width:0;border:0;outline:0;background:transparent;height:100%;
+
+  font-size:14.5px;font-family:inherit;color:#16202b}
+
+.srch-input::placeholder{color:#9aa8b6}
+
+.srch-input::-webkit-search-cancel-button{display:none}
+
+.srch-kbd{font-size:11px;color:#8a99a8;border:1px solid #dbe3ec;border-radius:5px;
+
+  padding:1px 6px;background:#f7fafc;line-height:1.5}
+
+.srch-clear{display:none;border:0;background:#eef1f6;color:#5b6b7e;width:22px;height:22px;
+
+  border-radius:50%;cursor:pointer;font-size:15px;line-height:1;padding:0;flex:0 0 22px}
+
+.srch-clear:hover{background:#e2e7ef;color:#15233b}
+
+.srch.on .srch-clear{display:block}
+
+.srch-stat{font-size:12.5px;color:#6b7a8c;padding:7px 2px 0;line-height:1.5}
+
+.srch-stat:empty{display:none}
+
+.srch-panel{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:90;
+
+  background:#fff;border:1px solid #dbe3ec;border-radius:12px;box-shadow:0 16px 44px rgba(11,37,69,.16);
+
+  max-height:min(64vh,480px);overflow:auto;overscroll-behavior:contain}
+
+.srch.on .srch-panel.has{display:block}
+
+.srch-sum{padding:9px 16px;font-size:12.5px;color:#6b7a8c;border-bottom:1px solid #eef1f6;
+
+  background:#fbfcfe;position:sticky;top:0;z-index:1}
+
+.srch-item{display:block;padding:10px 16px;border-bottom:1px solid #f2f5f9;text-decoration:none;
+
+  color:inherit;cursor:pointer}
+
+.srch-item:last-child{border-bottom:0}
+
+.srch-item:hover,.srch-item.cur{background:#f2f7fd}
+
+.srch-item.cur{box-shadow:inset 3px 0 0 #0b5fa5}
+
+.srch-meta{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#7b8899;margin-bottom:2px;
+
+  white-space:nowrap;overflow:hidden}
+
+.srch-id{font-family:Consolas,"SFMono-Regular",monospace;font-weight:700;color:#0a4ea3}
+
+.srch-tag{background:#eef3fb;color:#42556e;border-radius:4px;padding:0 6px}
+
+.srch-issue{background:#0b2545;color:#fff;border-radius:10px;padding:0 8px;font-weight:700}
+
+.srch-sub{overflow:hidden;text-overflow:ellipsis}
+
+.srch-tit{font-size:14px;font-weight:600;color:#15233b;line-height:1.45}
+
+.srch-snip{font-size:12.5px;color:#5b6b7e;margin-top:3px;line-height:1.55}
+
+.srch-snip em,.srch-tit em,.srch-sum em{font-style:normal;background:#fff1a8;color:#111;border-radius:2px;padding:0 1px}
+
+.srch-empty{padding:16px 16px;font-size:13px;color:#7b8899;line-height:1.7}
+
+.srch-empty b{color:#0a4ea3}
+
+mark.srch-mark{background:#fff1a8;color:#111;padding:0 1px;border-radius:2px}
+
+@keyframes srchFlash{0%{box-shadow:0 0 0 0 rgba(11,95,165,0)}12%{box-shadow:0 0 0 4px rgba(11,95,165,.42)}100%{box-shadow:0 0 0 0 rgba(11,95,165,0)}}
+
+.srch-flash{animation:srchFlash 1.9s ease}
+
+.srch-page{margin:0 0 14px}
+
+.srch-arch{max-width:1080px;margin:16px auto 0;padding:0 20px}
+
+@media(max-width:640px){
+
+  .srch-kbd{display:none}
+
+  .srch-box{height:44px}
+
+  .srch-input{font-size:16px}
+
+}
+
+
+
+
+
+
+details.pt3-item{background:#fff;border:1px solid #e3ebf5;border-left:4px solid #2f6fb5;border-radius:9px;overflow:hidden;margin:8px 0}details.pt3-item>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#fafcff}details.pt3-item>summary::-webkit-details-marker{display:none}details.pt3-item[open]>summary{border-bottom:1px solid #eef2f7}details.pt3-item[open] .chev{transform:rotate(180deg)}.pt3-body{padding:8px 14px 12px}
+.pt3-src{font-size:12px;color:#5b6b7e;flex:1}
+.pt3-orig{font-size:13px;color:#33404d;line-height:1.6;margin:6px 0;font-style:italic}
+.pt3-link{margin:4px 0}
+.pt3-link a{color:#1f6fc0;text-decoration:none;font-size:12px}
+.pt3-link a:hover{text-decoration:underline}
+.pt3-trans{font-size:13px;color:#2a3540;line-height:1.65;margin:6px 0}
+
+</style>
+
+</head><body>
+
+<div class="wrap">
+<div class="page-nav"><a class="nav-current" href="https://workbuddy.link/p/8HfJr5vgOgyrZUs8DQbgG1">最新一期</a><a class="nav-arch" href="https://pzibd.github.io/Global-Rail-Brief/archive.html">往期归档</a></div>
+<header class="rd-header"><h1>轨道出海日报 第47期 <span class="rd-date">2026年12月20日 星期日</span></h1>
+<p class="rd-sub">海外市场情报 · 中国轨道交通/铁路装备出海每日监测</p>
+<p class="rd-meta">监测窗口：2026-12-19 00:00 ~ 2026-12-20 00:00</p></header>
+<div class="srch srch-page" id="srch"><div class="srch-in"><div class="srch-box"><svg class="srch-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20.2 20.2 16.6 16.6"></path></svg><input class="srch-input" type="text" autocomplete="off" spellcheck="false" aria-label="搜索本期内容" placeholder="搜索本期：关键词 / 国家 / 企业 / 条目编号，如 越南、中车、CT-44"><button class="srch-clear" type="button" aria-label="清空搜索">×</button><kbd class="srch-kbd">/</kbd></div><div class="srch-panel" role="listbox" aria-label="搜索结果"></div></div></div>
+<div class="rd-toc"><b>目录：</b><a href="#overview">总览</a> · <a href="#part01">东亚·东南亚</a> · <a href="#part02">中东·独联体</a> · <a href="#part03">拉美</a> · <a href="#part04">非洲</a> · <a href="#part05">南亚·大洋洲</a> · <a href="#part06">跨区域</a> · <a href="#part07">舆情32条</a></div>
+<section id="overview"><div class="overview">本期六区共新增 4 条出海动态：东亚·东南亚 1（中国香港洪水桥西线招标）、中东·独联体 1（迪拜地铁金线主合同招标，跟进）、拉美 0（窗口内无实质新增，结转观察）、非洲 1（坦桑尼亚向乌干达移交2台米轨机车）、南亚·大洋洲 0（上期德里JICA贷款、孟加拉ADB贷款已收，结转观察）、跨区域 1（Stadler瑞士GoA4无人轨道车，仅作竞争参照）；舆情 32 条持平。</div><p class="schema-note"><b>编号说明：</b>CT＝城市轨道（地铁/轻轨/单轨等整车与系统）；RW＝干线铁路（含跨境通道与建设进展）；PL＝政策与前期（规划/批复/可研/招标）；PR＝竞品与产品（非中企厂商动态，仅作竞争参照）；PO＝舆情跟踪（在执项目按五档判定）。</p></section>
+<details class="part" id="part01"><summary><h2>PART01 · 东亚·东南亚 <span class="rcount">（1 条）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><div class="card" id="PL-93"><div class="chead"><span class="cid">PL-93</span><span class="ccat">政策与前期</span><span class="ctitle">中国香港特区政府启动洪水桥西线智慧绿色集体运输系统招标，2031年首阶段通车</span><span class="cbadge">A（T1 特区政府官方公告＋本港主流媒体署名，多源一致）</span></div><div class="cbody"><div class="frow"><span class="fl">区域/国家/城市</span><span class="fv">东亚 / 中国香港 / 洪水桥/厦村</span></div><div class="frow"><span class="fl">阶段</span><span class="fv">招标·启动（智慧绿色集体运输系统，双信封制）</span></div><div class="frow"><span class="fl">资讯</span><span class="fv">中国香港特区政府启动洪水桥西线智慧绿色集体运输系统招标，2031年首阶段通车</span></div><div class="frow r-content"><span class="fl">内容</span><span class="fv">中国香港特区政府12月18日宣布，行政长官会同行政会议已批准<strong>洪水桥/厦村新发展区智慧绿色集体运输系统洪水桥西线</strong>的财务安排，并于当日展开公开招标（招标编号 WD/06/2026），2027年6月18日中午截标，预计2027年批出合约并动工。线路全长约7公里、设10座车站，连接轻铁泥围站与颂富站、屯马线洪水桥站及未来港深西部铁路（洪水桥至前海）；首阶段7站工程费约<strong>14亿港元</strong>，2030年建成、<strong>2031年通车</strong>，余下3站预计2035年完工。系统采用环保路面模式、无须实体轨道的绿色集体运输方式，营运商负责融资、设计、建造、营运及维修，政府以双信封制评审（技术60%、价格40%）并向中标方批出田心路附近住宅用地发展权作财务资助。</span></div><div class="frow"><span class="fl">相关方</span><span class="fv">业主：中国香港特区政府运输及物流局、土木工程拓展署；承建/营运：公开招标中（中标方负责投融资建运维）</span></div><div class="frow"><span class="fl">关键词</span><span class="fv">PL；智慧绿色集体运输；北部都会区；公开招标；港深西部铁路</span></div><div class="frow"><span class="fl">进度/时间</span><span class="fv">12-18 批准财务安排并启动招标；2027-06-18 截标；2027 批约动工；2031 首阶段7站通车</span></div><div class="frow"><span class="fl">竞品/交叉</span><span class="fv">香港北都交通基建，属集运系统（智轨类）招标；与此前启德智轨系统同属绿色集体运输路网，非中企整车订单</span></div><div class="frow r-meta"><span class="fl">主源</span><span class="fv"><a href="https://www.hkcd.com.hk/hkcdweb/content/2026/12/19/content_8791405.html" rel="noopener" target="_blank">香港商报，2026-12-19</a></span></div><div class="frow r-meta"><span class="fl">佐证源</span><span class="fv">中国香港特区政府运输及物流局公告；腾讯新闻《明年动工，直通深圳前海》12-19</span></div><div class="frow r-meta"><span class="fl">置信度</span><span class="fv">A（T1 特区政府官方公告＋本港主流媒体署名，多源一致）</span></div><div class="frow r-meta"><span class="fl">语种/备注</span><span class="fv">中文（zh）/中文摘要；港澳台条目归东亚·东南亚区，官方口径金额与里程按原文保留</span></div></div></div></div></details><details class="part" id="part02"><summary><h2>PART02 · 中东·独联体 <span class="rcount">（1 条）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><div class="card" id="PL-94"><div class="chead"><span class="cid">PL-94</span><span class="ccat">政策与前期</span><span class="ctitle">迪拜道路与交通管理局启动地铁金线主合同招标，6家联合体竞逐、中企参与4家</span><span class="cbadge">B（T2 权威行业媒体转述＋业主 RTA 公告可核，多源一致；中文首发溯至 MEED）</span></div><div class="cbody"><div class="frow"><span class="fl">区域/国家/城市</span><span class="fv">中东·独联体 / 阿联酋 / 迪拜</span></div><div class="frow"><span class="fl">阶段</span><span class="fv">招标·主合同启动（跟进 PL-28 资格预审）</span></div><div class="frow"><span class="fl">资讯</span><span class="fv">迪拜道路与交通管理局启动地铁金线主合同招标，6家联合体竞逐、中企参与4家</span></div><div class="frow r-content"><span class="fl">内容</span><span class="fv">据中东 MEED 消息，迪拜道路与交通管理局（RTA）12月17日启动<strong>地铁金线（Gold Line）主合同招标</strong>，投标截止定于2027年7月下旬。金线全长超42公里、全线地下敷设、设18座车站，总投资约<strong>340亿迪拉姆（约93亿美元）</strong>，计划2032年9月完工，起于布尔迪拜古拜巴、止于朱美拉高尔夫庄园，建成后迪拜地铁里程将增加35%。主合同将设计、土建、机电、车辆与铁路系统整体打包，中标方还需承担投运后前三年运维支持。此前2026年10月9日共有6个联合体提交资格材料，其中<strong>4家含中国企业</strong>（中国中铁、中国中车、中国港湾、中国建筑、中国电建分别嵌入阿尔斯通、日立、西门子等牵头的联合体）；本报告跟进资格预审阶段（PL-28）的主合同招标新节点。</span></div><div class="frow"><span class="fl">相关方</span><span class="fv">业主：迪拜道路与交通管理局（RTA）；竞标联合体：阿尔斯通—中国中铁、中国中车—Limak—Mapa、日立—中国港湾—中国建筑、西门子—埃及Petrojet等6家</span></div><div class="frow"><span class="fl">关键词</span><span class="fv">PL；地铁金线；主合同招标；中企联合体；跟进PL-28</span></div><div class="frow"><span class="fl">进度/时间</span><span class="fv">12-17 启动主合同招标（事件日，中文12-19首披）；2027-07下旬截标；2032-09 计划完工</span></div><div class="frow"><span class="fl">竞品/交叉</span><span class="fv">阿尔斯通/日立/西门子分别牵头联合体，与中企同台竞标；金线为迪拜第三个地铁主干项目，仅作竞争参照</span></div><div class="frow r-meta"><span class="fl">主源</span><span class="fv"><a href="https://news.goalfore.cn/latest/detail/113267.html" rel="noopener" target="_blank">国复咨询《迪拜地铁金线启动主合同招标》，2026-12-19（据中东MEED）</a></span></div><div class="frow r-meta"><span class="fl">佐证源</span><span class="fv">腾讯新闻同源转载 12-19；迪拜RTA 招标公告（编号及截标期）；HomeBazaar 引 RTA 数据</span></div><div class="frow r-meta"><span class="fl">置信度</span><span class="fv">B（T2 权威行业媒体转述＋业主 RTA 公告可核，多源一致；中文首发溯至 MEED）</span></div><div class="frow r-meta"><span class="fl">语种/备注</span><span class="fv">中文（zh）/中文摘要；事件日12-17早于窗口、中文12-19首次披露，按规范收录并标回溯</span></div></div></div></div></details><details class="part" id="part03"><summary><h2>PART03 · 拉美 <span class="rcount">（0 条）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><p class="empty">窗口内暂无新增（结转观察）</p></div></details><details class="part" id="part04"><summary><h2>PART04 · 非洲 <span class="rcount">（1 条）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><div class="card" id="RW-153"><div class="chead"><span class="cid">RW-153</span><span class="ccat">干线铁路</span><span class="ctitle">坦桑尼亚向乌干达移交2台米轨机车，提升中央走廊跨境货运能力</span><span class="cbadge">A（T1 国家通讯社本社稿＋坦桑主流媒体互证，多源一致）</span></div><div class="cbody"><div class="frow"><span class="fl">区域/国家/城市</span><span class="fv">非洲 / 坦桑尼亚/乌干达 / 姆万扎</span></div><div class="frow"><span class="fl">阶段</span><span class="fv">交付·移交（跨境铁路运力合作）</span></div><div class="frow"><span class="fl">资讯</span><span class="fv">坦桑尼亚向乌干达移交2台米轨机车，提升中央走廊跨境货运能力</span></div><div class="frow r-content"><span class="fl">内容</span><span class="fv">据新华社与坦桑尼亚《卫报》12月19日报道，坦桑尼亚在<strong>姆万扎火车站向乌干达移交2台米轨（MGR）机车</strong>，每台可牵引约20节车厢、载重1200吨，属坦方24台机车车队的一部分。坦桑尼亚交通部长 Makame Mbarawa 与乌干达国务部长 Julius Wandera 出席移交仪式。Mbarawa 表示此举旨在<strong>提升乌干达经达累斯萨拉姆港的货运量</strong>、降低运输成本并强化两国经济一体化；乌方称坦桑尼亚是乌干达大米、水泥、煤炭、食用油等货物进出口的安全便捷通道。移交是落实两国领导人加强运输合作共识的最新步骤。</span></div><div class="frow"><span class="fl">相关方</span><span class="fv">移交方：坦桑尼亚铁路公司/交通部；接收方：乌干达交通部；通道：坦桑尼亚中央走廊—达累斯萨拉姆港</span></div><div class="frow"><span class="fl">关键词</span><span class="fv">RW；米轨机车；跨境货运；中央走廊；坦乌合作</span></div><div class="frow"><span class="fl">进度/时间</span><span class="fv">12-19 姆万扎移交仪式；后续用于中央走廊跨境货运</span></div><div class="frow"><span class="fl">竞品/交叉</span><span class="fv">区域铁路存量运力合作，非中企整车订单；与 RW-85（坦乌跨境标准轨框架）同属坦乌铁路合作线</span></div><div class="frow r-meta"><span class="fl">主源</span><span class="fv"><a href="https://english.news.cn/africa/20261220/8aeede416a604e5dbdfd980463bfb8c3/c.html" rel="noopener" target="_blank">新华网英文（Xinhua），2026-12-19</a></span></div><div class="frow r-meta"><span class="fl">佐证源</span><span class="fv">IPP Media《The Guardian》（坦桑尼亚），2026-12-19</span></div><div class="frow r-meta"><span class="fl">置信度</span><span class="fv">A（T1 国家通讯社本社稿＋坦桑主流媒体互证，多源一致）</span></div><div class="frow r-meta"><span class="fl">语种/备注</span><span class="fv">英语（en）/中文摘要；国家通讯社本社稿，事实按原文保留</span></div></div></div></div></details><details class="part" id="part05"><summary><h2>PART05 · 南亚·大洋洲 <span class="rcount">（0 条）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><p class="empty">窗口内暂无新增（结转观察）</p></div></details><details class="part" id="part06"><summary><h2>PART06 · 跨区域 <span class="rcount">（1 条）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><div class="card" id="PR-94"><div class="chead"><span class="cid">PR-94</span><span class="ccat">竞品与产品</span><span class="ctitle">Stadler与Appenzeller Bahnen揭幕瑞士首款GoA4无人驾驶轨道车</span><span class="cbadge">B（T2 行业权威媒体原文，揭幕事件12-10早于窗口、12-19首次深度报道）</span></div><div class="cbody"><div class="frow"><span class="fl">区域/国家/城市</span><span class="fv">跨区域 / 瑞士 / Rheineck—Walzenhausen</span></div><div class="frow"><span class="fl">阶段</span><span class="fv">首车下线·技术验证（GoA4 无人驾驶轨道车揭幕）</span></div><div class="frow"><span class="fl">资讯</span><span class="fv">Stadler与Appenzeller Bahnen揭幕瑞士首款GoA4无人驾驶轨道车</span></div><div class="frow r-content"><span class="fl">内容</span><span class="fv">据《Railway Gazette International》12月19日报道，Stadler 与 Appenzeller Bahnen 联合揭幕一款定制电动轨道车，用于将瑞士 <strong>Rheineck—Walzenhausen 齿轨—黏着线路</strong>改造为无人值守全自动（GoA4）运营。该线路为1200毫米窄轨、全长1964米、爬升272米，改造项目「Zukunftsbahn RhW」总投资约<strong>5100万瑞士法郎</strong>（含3800万基建、1250万车辆与自动化），主线工程合同约2700万瑞郎已于2026年8月授出。新车 AB Bet 1/2 6002 长10.7米、载客64人，基于 Stadler Nova Pro 通信式列车控制技术，配雷达、激光雷达与摄像头监测障碍物；<strong>2027年1月启动基建工程、2027年三季度测试、2028年恢复载客</strong>。</span></div><div class="frow"><span class="fl">相关方</span><span class="fv">运营方：Appenzeller Bahnen（瑞士）；供应方：Stadler（瑞士，竞品）；基建承包：Walo Bertschinger</span></div><div class="frow"><span class="fl">关键词</span><span class="fv">PR；Stadler；GoA4无人驾驶；齿轨铁路；竞争参照</span></div><div class="frow"><span class="fl">进度/时间</span><span class="fv">12-10 车辆揭幕（RGI 12-19 深度报道）；2027-01 开工；2027-Q3 测试；2028 载客</span></div><div class="frow"><span class="fl">竞品/交叉</span><span class="fv">Stadler（竞品，欧洲）GoA4 自动化轨道车技术验证；欧洲本土市场，仅作竞争参照</span></div><div class="frow r-meta"><span class="fl">主源</span><span class="fv"><a href="https://loporail.com/news/driverless-railcar-unveiled-for-swiss-railway-automation-project" rel="noopener" target="_blank">Railway Gazette International（经 LopoRail 转载），2026-12-19</a></span></div><div class="frow r-meta"><span class="fl">佐证源</span><span class="fv">Mainline Report 12-19；Appenzeller Bahnen 官方项目说明</span></div><div class="frow r-meta"><span class="fl">置信度</span><span class="fv">B（T2 行业权威媒体原文，揭幕事件12-10早于窗口、12-19首次深度报道）</span></div><div class="frow r-meta"><span class="fl">语种/备注</span><span class="fv">英语（en）/中文摘要；技术参数按原文保留，仅作竞争参照</span></div></div></div></div></details><details class="part" id="part07"><summary><h2>PART07 · 舆情跟踪 <span class="rcount">（32 条 · 状态说明）</span></h2><span class="fold-ind"><span class="chev"></span><span class="fi-open">展开</span><span class="fi-close">收起</span></span></summary><div class="part-body"><p class="muted">以下为在执与历史项目舆情跟踪，按五档判定；本期 32 条均维持上期评估，状态持平。窗口内（12-19）逐项核对未见实质增量。</p><div class="po-legend" role="group"><button class="lg on" data-f="all" type="button">全部 32</button><button class="lg" data-f="flat" type="button"><span class="dot" style="background:#7a899b"></span>持平 32</button></div><div class="po-list"><details class="po" data-s="flat" id="PO-01"><summary><span class="po-id">PO-01</span><span class="po-main"><span class="po-title">蒙特雷单轨4号线</span><span class="po-sub">墨西哥 · 拉美 · 在运营</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">100% 高架贯通与车站完工、2027 全线商用开通</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://ie.headtopics.com/news/samuel-garc-a-supervisa-trabajos-en-l-neas-4-y-del-metro-de-88737504" target="_blank" rel="noopener">https://ie.headtopics.com/news/samuel-garc-a-supervisa-trabajos-…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-02"><summary><span class="po-id">PO-02</span><span class="po-main"><span class="po-title">蒙特雷单轨6号线</span><span class="po-sub">墨西哥 · 拉美 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">100% 高架贯通与车站完工、2027 全线商用开通</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://ie.headtopics.com/news/samuel-garc-a-supervisa-trabajos-en-l-neas-4-y-del-metro-de-88737504" target="_blank" rel="noopener">https://ie.headtopics.com/news/samuel-garc-a-supervisa-trabajos-…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-03"><summary><span class="po-id">PO-03</span><span class="po-main"><span class="po-title">坎佩切数轨(DRT)</span><span class="po-sub">墨西哥 · 拉美 · 在执行</span></span><span class="po-focus">运营状态</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">常态化运营/线网优化</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-04"><summary><span class="po-id">PO-04</span><span class="po-main"><span class="po-title">圣保罗DRT</span><span class="po-sub">巴西 · 拉美 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">「Bonde SP」项目投资 28 亿雷亚尔（约 5.2 亿美元）；2 线 37 站约 17.4km，21 列 DRT 车辆由中国中车制造</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2027-12 首段建成通车；2029-03 全部完工</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.imsilkroad.com/p/818672.html" target="_blank" rel="noopener">https://www.imsilkroad.com/p/818672.html</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://viatrolebus.com.br/2026/11/nunes-assina-contrato-do-bonde-sem-trilhos-nesta-sexta" target="_blank" rel="noopener">https://viatrolebus.com.br/2026/11/nunes-assina-contrato-do-bond…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-05"><summary><span class="po-id">PO-05</span><span class="po-main"><span class="po-title">库里提巴DRT</span><span class="po-sub">巴西 · 拉美 · 机会跟踪·未签约</span></span><span class="po-focus">机会跟踪</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">延伸至Pinhais总站</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-06"><summary><span class="po-id">PO-06</span><span class="po-main"><span class="po-title">马坦萨DRT</span><span class="po-sub">阿根廷 · 拉美 · 机会跟踪·未签约</span></span><span class="po-focus">机会跟踪</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">落地试点可行性研究</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-07"><summary><span class="po-id">PO-07</span><span class="po-main"><span class="po-title">罗萨里奥DRT</span><span class="po-sub">阿根廷 · 拉美 · 机会跟踪·未签约</span></span><span class="po-focus">机会跟踪</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-09"><summary><span class="po-id">PO-09</span><span class="po-main"><span class="po-title">利雅得KAFD金融城单轨</span><span class="po-sub">沙特 · 中东·独联体 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">3.6km 环形高架线、6 列全自动单轨、6 站；列车由中车南京浦镇制造</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2027 年开通试运营；车辆交付节点</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.aciep.net/blog/archives/3698" target="_blank" rel="noopener">https://www.aciep.net/blog/archives/3698</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://nsn.asia/consortium-of-companies-from-saudi-arabia-china-to-modernize-monorail-system-in-riyadh-city-of-ksa/" target="_blank" rel="noopener">https://nsn.asia/consortium-of-companies-from-saudi-arabia-china…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-10"><summary><span class="po-id">PO-10</span><span class="po-main"><span class="po-title">香港机场三跑道APM</span><span class="po-sub">中国香港 · 中国香港 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2027年T2空侧侧楼贯通</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-11"><summary><span class="po-id">PO-11</span><span class="po-main"><span class="po-title">香港屯门轻轨LRV</span><span class="po-sub">中国香港 · 中国香港 · 在运营</span></span><span class="po-focus">运营状态</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">日常运营/车辆更新</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-12"><summary><span class="po-id">PO-12</span><span class="po-main"><span class="po-title">澳门轻轨车贯通道改造</span><span class="po-sub">中国澳门 · 中国澳门 · 在执行</span></span><span class="po-focus">规划审批</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">澳琴L1线贯通、东线2029</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.gcs.gov.mo/news/detail/zh-hant/N26JWx01kT" target="_blank" rel="noopener">https://www.gcs.gov.mo/news/detail/zh-hant/N26JWx01kT</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-13"><summary><span class="po-id">PO-13</span><span class="po-main"><span class="po-title">新加坡机场捷运APM</span><span class="po-sub">新加坡 · 东南亚 · 在运营</span></span><span class="po-focus">运营状态</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">日常运营</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-14"><summary><span class="po-id">PO-14</span><span class="po-main"><span class="po-title">孟买1号线</span><span class="po-sub">印度 · 南亚·大洋洲 · 在运营</span></span><span class="po-focus">运营状态</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">六编组扩编(待解债务)</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-15"><summary><span class="po-id">PO-15</span><span class="po-main"><span class="po-title">德里诺伊达地铁</span><span class="po-sub">印度 · 南亚·大洋洲 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">2254亿卢比</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">4年建成8站</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.thedailyjagran.com/india/news/noida-metro-aqua-line-to-get-major-upgrade-6-minute-peak-hour-frequency-late-night-services-to-be-extended-to-1125-pm-10333628" target="_blank" rel="noopener">https://www.thedailyjagran.com/india/news/noida-metro-aqua-line-…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-16"><summary><span class="po-id">PO-16</span><span class="po-main"><span class="po-title">班加罗尔二期地铁</span><span class="po-sub">印度 · 南亚·大洋洲 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">粉线开通批准与载客、蓝线 KR Puram—Marathahalli 试运行与逐步投运、机场段 2027 投运</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.thehindu.com/news/national/karnataka/bengaluru-pink-line-metro-opening-approval-expected-within-five-days-blue-line-trial-runs-by-october-end/article71612366.ece" target="_blank" rel="noopener">https://www.thehindu.com/news/national/karnataka/bengaluru-pink-…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-17"><summary><span class="po-id">PO-17</span><span class="po-main"><span class="po-title">第比利斯地铁</span><span class="po-sub">格鲁吉亚 · 中东·独联体 · 在执行</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">1.494亿欧元</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">测试与 2027 投运节点</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-18"><summary><span class="po-id">PO-18</span><span class="po-main"><span class="po-title">海外某首都地铁项目</span><span class="po-sub">海外 · 海外 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-19"><summary><span class="po-id">PO-19</span><span class="po-main"><span class="po-title">Kenya SGR Passenger Coach</span><span class="po-sub">肯尼亚 · 非洲 · 在交付/在运营</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">—（增班为运营节点）</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">剩余围栏/信号收尾；连通奈瓦沙</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.kbc.co.ke/kenya-railways-announces-temporary-changes-to-train-schedules/" target="_blank" rel="noopener">https://www.kbc.co.ke/kenya-railways-announces-temporary-changes…</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="肯尼亚铁路公司官方社媒帖发布（境外社媒，不可访问）" target="_blank" rel="noopener">肯尼亚铁路公司官方社媒帖发布（境外社媒，不可访问）</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-20"><summary><span class="po-id">PO-20</span><span class="po-main"><span class="po-title">Nigeria Passenger Coach</span><span class="po-sub">尼日利亚 · 非洲 · 在交付/在运营</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">蓝线二期全长约14km（已通车一期13km）；培训项目金额未披露</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">蓝线二期18个月内完工目标；培训中心落地与本土化运营扩围</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://fmino.gov.ng/federal-government-approves-procurement-of-surveillance-equipment-additional-railway-coaches" target="_blank" rel="noopener">https://fmino.gov.ng/federal-government-approves-procurement-of-…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-21"><summary><span class="po-id">PO-21</span><span class="po-main"><span class="po-title">Turkmenistan Passenger Coach</span><span class="po-sub">土库曼斯坦 · 中东·独联体 · 在交付</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2026机车维保/新购</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-22"><summary><span class="po-id">PO-22</span><span class="po-main"><span class="po-title">Guinea Passenger Coaches</span><span class="po-sub">几内亚 · 非洲 · 在交付</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">420万美元</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">A</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">后续交付与运营扩线</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.railwaysafrica.com/news/guineas-president-makes-inaugural-journey-on-compagnie-du-transguin%C3%A9en-passenger-train" target="_blank" rel="noopener">https://www.railwaysafrica.com/news/guineas-president-makes-inau…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-23"><summary><span class="po-id">PO-23</span><span class="po-main"><span class="po-title">突尼斯动车组</span><span class="po-sub">突尼斯 · 非洲 · 在交付</span></span><span class="po-focus">合同签约</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">7500万欧元</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2028年初首批交付</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-24"><summary><span class="po-id">PO-24</span><span class="po-main"><span class="po-title">马来西亚动力集中动车组</span><span class="po-sub">马来西亚 · 东南亚 · 在交付</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">一期约RM503亿（≈110亿美元）；延伸段待评估</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">12月中通车运营；延伸段技术评估与征地（约4.5年）</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="KTMB 官方社媒页发布（境外社媒，不可访问）" target="_blank" rel="noopener">KTMB 官方社媒页发布（境外社媒，不可访问）</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://www.ktmb.com.my/assets/pdf/2026/1111-MYkomuter50-%20Terma%20dan%20Syarat.pdf" target="_blank" rel="noopener">https://www.ktmb.com.my/assets/pdf/2026/1111-MYkomuter50-%20Term…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-25"><summary><span class="po-id">PO-25</span><span class="po-main"><span class="po-title">万卡约—万卡韦利卡铁路(Tren Macho)</span><span class="po-sub">秘鲁 · 拉美 · 在执行</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">约3亿美元</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2026-12-30详设批准</span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-26"><summary><span class="po-id">PO-26</span><span class="po-main"><span class="po-title">圣保罗地铁15号线银线单轨(增购)</span><span class="po-sub">巴西 · 拉美 · 在交付</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">S 车队 19 列 × 7 编组共 133 辆；线路已通车 14.6km/11 站，日客流 15 万+</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2026-12 首列商业运营；Ragueb Chohfi 车辆段交付；线路向 Ipiranga/Jacu-Pêssego 延伸</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://revistaferroviaria.com.br/en/2026/07/sao-paulo-metro-to-operate-new-alstom-crrc-trains-by-year-end" target="_blank" rel="noopener">https://revistaferroviaria.com.br/en/2026/07/sao-paulo-metro-to-…</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://regional.chinadaily.com.cn/cn/2022-06/14/c_770789.htm" target="_blank" rel="noopener">https://regional.chinadaily.com.cn/cn/2022-06/14/c_770789.htm</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-27"><summary><span class="po-id">PO-27</span><span class="po-main"><span class="po-title">开罗Monorail 300单轨</span><span class="po-sub">埃及 · 中东·独联体 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">280 辆（120+160）；两线合计约 94km/33 站；项目融资约 45 亿欧元</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">十月六日城线开通；新首都线运营爬坡</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.pats-crrc.com/scxm/1831608493034303488.html" target="_blank" rel="noopener">https://www.pats-crrc.com/scxm/1831608493034303488.html</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://en.wikipedia.org/wiki/Cairo_Monorail" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Cairo_Monorail</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-28"><summary><span class="po-id">PO-28</span><span class="po-main"><span class="po-title">新加坡东北线C751A翻新及CdM加装</span><span class="po-sub">新加坡 · 东亚·东南亚 · 在执行</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">25 列 150 辆翻新，1.167 亿新元；GoA4 全自动，全球首条全地下无人驾驶线</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">CdM 系统向 C751B/C751C 车队推广</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.crrcgc.cc/crrcgc/2026-09/17/article_2026091715403790460.html" target="_blank" rel="noopener">https://www.crrcgc.cc/crrcgc/2026-09/17/article_2026091715403790…</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://www.straitstimes.com/singapore/politics/16-first-gen-nel-trains-refurbished-remaining-9-to-follow-by-2026-chee-hong-tat" target="_blank" rel="noopener">https://www.straitstimes.com/singapore/politics/16-first-gen-nel…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-29"><summary><span class="po-id">PO-29</span><span class="po-main"><span class="po-title">新加坡武吉班让APM300R</span><span class="po-sub">新加坡 · 东亚·东南亚 · 在交付</span></span><span class="po-focus">交付进展</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">19 辆 APM300R 改造</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">剩余车辆交付与全线切换</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="http://en.pats-crrc.com/about/8.html" target="_blank" rel="noopener">http://en.pats-crrc.com/about/8.html</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-30"><summary><span class="po-id">PO-30</span><span class="po-main"><span class="po-title">吉隆坡国际机场APM300R</span><span class="po-sub">马来西亚 · 东亚·东南亚 · 在运营</span></span><span class="po-focus">运营表现</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">3 列 × 3 辆 Innovia APM R；1.2km/2 站</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">运营爬坡与可用性表现</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="http://en.pats-crrc.com/shhd_xq/3.html" target="_blank" rel="noopener">http://en.pats-crrc.com/shhd_xq/3.html</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://www.industry-asia-pacific.com/news/97078-alstom-delivers-automated-people-mover-system-to-mahb-for-kuala-lumpur-international-airport" target="_blank" rel="noopener">https://www.industry-asia-pacific.com/news/97078-alstom-delivers…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-31"><summary><span class="po-id">PO-31</span><span class="po-main"><span class="po-title">多米尼加圣地亚哥Monorail 300单轨</span><span class="po-sub">多米尼加 · 拉美 · 在执行</span></span><span class="po-focus">工程进度</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">13+2 列 × 4 编组（52+8 辆）；12.8km/14 站；联合体合同约 5 亿欧元</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">2027-28 全线完工；车辆交付节点</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="http://www.alstom.info/press-releases-news/2023/8/alstom-consortium-selected-deliver-dominican-republics-first-monorail-system" target="_blank" rel="noopener">http://www.alstom.info/press-releases-news/2023/8/alstom-consort…</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://en.wikipedia.org/wiki/Santiago_Light_Rail" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Santiago_Light_Rail</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-32"><summary><span class="po-id">PO-32</span><span class="po-main"><span class="po-title">沙巴州内燃动车组(Sabah DMU)</span><span class="po-sub">马来西亚 · 东亚·东南亚 · 在运营</span></span><span class="po-focus">售后与增购</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">DMU 车队为浦镇历史供货（沙巴州铁路局 JKNS 营运 Beaufort–Tenom 线）；13MP（2026-2030）在办增购 2 节 DMU 无动力拖车＋1 台机车，2026 年拟再购 4 节无动力车</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">13MP 增购（2 节拖车＋1 台机车）授标与交付；2026 年 4 节无动力车采购启动</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://southeastasiainfra.com/sabah-plans-39-rail-infrastructure-projects-under-13th-malaysia-plan/" target="_blank" rel="noopener">https://southeastasiainfra.com/sabah-plans-39-rail-infrastructur…</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://www.thestar.com.my/news/nation/2026/05/02/ewon-inspects-beaufort-tenom-railway-still-lifeline-for-tenom-folk" target="_blank" rel="noopener">https://www.thestar.com.my/news/nation/2026/05/02/ewon-inspects-…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details><details class="po" data-s="flat" id="PO-33"><summary><span class="po-id">PO-33</span><span class="po-main"><span class="po-title">曼谷黄线/粉线单轨</span><span class="po-sub">泰国 · 东亚·东南亚 · 在运营</span></span><span class="po-focus">运营表现</span><span class="po-sent s-flat">持平</span><span class="chev"></span></summary><div class="po-body"><div class="po-grid"><div class="po-row"><span class="pl">金额</span><span class="pv">黄线 30.4km/23 站＋粉线 34.5km/30 站（粉线 2025 年拟增 2 站）；72 列 288 辆 Innovia Monorail 300 全部由 PATS（中车浦镇阿尔斯通）制造；Alstom 持 20 年系统维保合同（2018 签订，至 2038）</span></div><div class="po-row"><span class="pl">定级</span><span class="pv">B</span></div><div class="po-row"><span class="pl">日期</span><span class="pv">窗口内（12-19）</span></div><div class="po-row wide"><span class="pl">近期动态</span><span class="pv">窗口内（12-18）未见该项目实质增量，状态维持上期评估（持平）。</span></div><div class="po-row wide"><span class="pl">下一节点</span><span class="pv">粉线 2 座新站开通；双线客流爬坡与维保期运营表现</span></div><div class="po-row wide"><span class="pl">主来源</span><span class="pv"><a href="https://www.railwaypro.com/wp/innovia-monorail-enters-service-on-bangkoks-pink-line/" target="_blank" rel="noopener">https://www.railwaypro.com/wp/innovia-monorail-enters-service-on…</a></span></div><div class="po-row wide"><span class="pl">佐证来源</span><span class="pv"><a href="https://alstom.com/solutions/services/flexcare-perform-rail-maintenance-services-all-types-assets" target="_blank" rel="noopener">https://alstom.com/solutions/services/flexcare-perform-rail-main…</a></span></div><div class="po-row wide"><span class="pl">备注</span><span class="pv">窗口内（12-18）未见实质更新，维持持平</span></div></div></div></details></div><div class="po-top3"><h3>个人观点 Top3</h3><div class="pt3-item"><div class="pt3-src">轨道交通爱好者博主（摩洛哥基建） · 原文 en（英语元数据；正文阿拉伯语）</div><div class="pt3-quote">شاهد روعة تصميم محطة القطار السريع في قلب الرباط المغرب 😍🚄 #Shorts #Railway #Morocco #rabat | جولة سريعة من الخارج لاستكشاف التصميم المعماري العصري لمحطة القطار السريع (البراق) الرباط أكدال في قلب العاصمة المغربية. 🇲🇦🚄 #Shorts #Trains #HighSpeedTrain #Railway #TrainTravel #Morocco #Rabat #AlBoraq #ONCF</div><div class="pt3-link"><a href="https://www.youtube.com/watch?v=erg5WT4pAkQ" target="_blank" rel="noopener">查看原帖</a></div><div class="pt3-trans"><b>中文翻译：</b>「来看看摩洛哥首都拉巴特市中心高铁站的惊艳设计！」——从外部快速探访位于摩洛哥首都中心的 Al Boraq 高铁站（拉巴特 Akdal 站）的现代建筑设计。视频为个人打卡式体验，含 Al Boraq、ONCF（摩洛哥国家铁路）等铁路标签，无工程金额或里程数据。</div></div><div class="pt3-item"><div class="pt3-src">个人旅行博主（沙特基建） · 原文 hi（印地语元数据；正文英语）</div><div class="pt3-quote">सऊदी अरब रेलवेस्टेशन | Join us for a quick look at one of the most stunning modern railway stations in Saudi Arabia. This architectural marvel blends futuristic design with incredible efficiency, serving as a hub for high-speed travel in the region. In this video, we take a walk through the plaza to admire the intricate white lattice arches and the sweeping canopy that defines this landmark.</div><div class="pt3-link"><a href="https://www.youtube.com/watch?v=7uFqbTwaDn4" target="_blank" rel="noopener">查看原帖</a></div><div class="pt3-trans"><b>中文翻译：</b>「沙特阿拉伯火车站」：带大家快速看一座沙特最惊艳的现代化火车站——这座建筑杰作融合未来感设计与高效运营，是地区高铁出行的枢纽。视频漫步广场，欣赏标志性的白色格栅拱架与流线型顶棚，并近距离观看高铁列车进出站，展示沙特基础设施的快速发展。为个人观感体验，无金额与工程节点数据。</div></div><div class="pt3-item"><div class="pt3-src">历史科普个人博主（汉志铁路） · 原文 ur（乌尔都语元数据；正文英语/乌尔都语）</div><div class="pt3-quote">Hejaz Railway: Purani Train Madinah Kaise Pohnchi? #HejazRailway #SaudiArabia | Discover the incredible history of the Hejaz Railway, one of the most remarkable railway projects in Islamic and Saudi Arabian history. Built during the Ottoman Empire, the Hejaz Railway connected Damascus with Madinah and transformed the journey of pilgrims. Discover its historical importance, the reasons behind its decline, and how Saudi Arabia developed its modern railway network, including the Haramain High-Speed Railway.</div><div class="pt3-link"><a href="https://www.youtube.com/watch?v=ks98Av7dR88" target="_blank" rel="noopener">查看原帖</a></div><div class="pt3-trans"><b>中文翻译：</b>「汉志铁路：老火车如何抵达麦地那？」——探究奥斯曼帝国时期修建、连接大马士革与麦地那并改变朝圣者旅程的汉志铁路的惊人历史，讲述其历史意义、衰落原因，以及沙特如何在包括麦加—麦地那高铁（Haramain High-Speed Railway）在内的现代铁路网上持续发展。为历史科普类个人观点，属既有线路回顾。</div></div></div></div></details>
+</div>
+
+<script>
+
+
+
+(function(){
+
+  function openAncestors(el){
+
+    try{
+
+      var d = el.closest ? el.closest('details') : null;
+
+      while(d){ if(d.tagName==='DETAILS'){ d.open=true; } var p=d.parentElement; d = p ? (p.closest?p.closest('details'):null) : null; }
+
+    }catch(e){}
+
+  }
+
+  document.addEventListener('click',function(e){
+
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+
+    if(a){ var id=a.getAttribute('href').slice(1); try{ var t=document.getElementById(id); if(t) openAncestors(t); }catch(err){} }
+
+  });
+
+  window.addEventListener('hashchange',function(){
+
+    var id=location.hash.slice(1); try{ var t=document.getElementById(id); if(t) openAncestors(t); }catch(err){}
+
+  });
+
+})();
+
+
+
+</script>
+<script>
+
+/* 站内搜索 —— 当期页面版（注入到统一 <script> 内） */
+
+(function () {
+
+  var root = document.getElementById('srch');
+
+  if (!root || root.getAttribute('data-ready')) return;
+
+  root.setAttribute('data-ready', '1');
+
+
+
+  var input = root.querySelector('.srch-input');
+
+  var panel = root.querySelector('.srch-panel');
+
+  var clearBtn = root.querySelector('.srch-clear');
+
+  var idx = [], hits = [], sel = -1, marks = [], parents = [], timer = null;
+
+
+
+  function clean(s) { return (s || '').replace(/\s+/g, ' ').trim(); }
+
+  function low(s) { return clean(s).toLowerCase(); }
+
+  function esc(s) {
+
+    return String(s).replace(/[&<>"]/g, function (c) {
+
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+
+    });
+
+  }
+
+  function rxEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+  function terms(q) { return low(q).split(/\s+/).filter(Boolean).slice(0, 6); }
+
+
+
+  /* ---------- 建立索引：条目卡片 + 一句话总览 + 舆情表行 ---------- */
+
+  function buildIndex() {
+
+    idx = [];
+
+    var n = 0, k;
+
+    var cards = document.querySelectorAll('.card[id]');
+
+    for (k = 0; k < cards.length; k++) {
+
+      var c = cards[k];
+
+      var idEl = c.querySelector('.cid');
+
+      var tEl = c.querySelector('.ctitle');
+
+      var regEl = c.querySelector('.frow .fv');
+
+      idx.push({
+
+        el: c, n: n++,
+
+        id: clean(idEl ? idEl.textContent : c.id),
+
+        title: clean(tEl ? tEl.textContent : ''),
+
+        sub: clean(regEl ? regEl.textContent : ''),
+
+        type: '条目',
+
+        raw: clean(c.textContent),
+
+        text: low(c.textContent)
+
+      });
+
+    }
+
+    var ov = document.querySelector('#overview .overview');
+
+    if (ov) {
+
+      idx.push({
+
+        el: ov, n: n++, id: '', title: '一句话总览', sub: '本期摘要', type: '总览',
+
+        raw: clean(ov.textContent), text: low(ov.textContent)
+
+      });
+
+    }
+
+    var rows = document.querySelectorAll('#part07 table tr');
+
+    for (k = 0; k < rows.length; k++) {
+
+      var tr = rows[k];
+
+      if (tr.querySelector('th')) continue;
+
+      var td = tr.querySelectorAll('td');
+
+      if (td.length < 4) continue;
+
+      idx.push({
+
+        el: tr, n: n++,
+
+        id: clean(td[0].textContent),
+
+        title: clean(td[1].textContent) + ' · ' + clean(td[2].textContent),
+
+        sub: clean(td[4] ? td[4].textContent : '') + (td[5] ? ' · ' + clean(td[5].textContent) : ''),
+
+        type: '舆情',
+
+        raw: clean(tr.textContent), text: low(tr.textContent)
+
+      });
+
+    }
+
+  }
+
+
+
+  /* ---------- 打分 ---------- */
+
+  function score(it, ts) {
+
+    var i, t;
+
+    for (i = 0; i < ts.length; i++) { if (it.text.indexOf(ts[i]) < 0) return -1; }
+
+    var s = 10, idn = low(it.id), titn = low(it.title);
+
+    for (i = 0; i < ts.length; i++) {
+
+      t = ts[i];
+
+      if (idn && idn === t) s += 140;
+
+      else if (idn && idn.indexOf(t) === 0) s += 70;
+
+      if (titn.indexOf(t) >= 0) s += 40;
+
+    }
+
+    if (it.type === '条目') s += 8;
+
+    return s;
+
+  }
+
+
+
+  /* ---------- 片段与高亮文字 ---------- */
+
+  function snippet(raw, ts) {
+
+    var l = raw.toLowerCase(), pos = -1, i, p;
+
+    for (i = 0; i < ts.length; i++) {
+
+      p = l.indexOf(ts[i]);
+
+      if (p >= 0 && (pos < 0 || p < pos)) pos = p;
+
+    }
+
+    if (pos < 0) pos = 0;
+
+    var st = Math.max(0, pos - 34), en = Math.min(raw.length, pos + 96);
+
+    return (st > 0 ? '…' : '') + raw.slice(st, en) + (en < raw.length ? '…' : '');
+
+  }
+
+  function emph(s, ts) {
+
+    var out = esc(s), i, t;
+
+    for (i = 0; i < ts.length; i++) {
+
+      t = rxEsc(esc(ts[i]));
+
+      if (!t) continue;
+
+      out = out.replace(new RegExp('(' + t + ')', 'gi'), '<em>$1</em>');
+
+    }
+
+    return out;
+
+  }
+
+
+
+  /* ---------- 页面内命中词高亮 ---------- */
+
+  function clearMarks() {
+
+    for (var i = 0; i < marks.length; i++) {
+
+      var m = marks[i], p = m.parentNode;
+
+      if (!p) continue;
+
+      p.replaceChild(document.createTextNode(m.textContent), m);
+
+      if (parents.indexOf(p) < 0) parents.push(p);
+
+    }
+
+    marks = [];
+
+    for (var j = 0; j < parents.length; j++) { try { parents[j].normalize(); } catch (e) {} }
+
+    parents = [];
+
+  }
+
+  function highlight(ts) {
+
+    clearMarks();
+
+    if (!ts.length) return;
+
+    var scopes = document.querySelectorAll('.card, #part07 table, #overview');
+
+    var nodes = [], s, w, n;
+
+    for (s = 0; s < scopes.length; s++) {
+
+      w = document.createTreeWalker(scopes[s], NodeFilter.SHOW_TEXT, null, false);
+
+      while ((n = w.nextNode())) {
+
+        var v = n.nodeValue;
+
+        if (!v || !v.trim()) continue;
+
+        var tag = n.parentNode && n.parentNode.nodeName;
+
+        if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'MARK') continue;
+
+        var lv = v.toLowerCase(), hit = false;
+
+        for (var i = 0; i < ts.length; i++) { if (lv.indexOf(ts[i]) >= 0) { hit = true; break; } }
+
+        if (hit) nodes.push(n);
+
+      }
+
+    }
+
+    for (var q = 0; q < nodes.length && marks.length < 400; q++) {
+
+      var node = nodes[q], rest = node.nodeValue, frag = document.createDocumentFragment(), guard = 0;
+
+      while (guard++ < 60) {
+
+        var l2 = rest.toLowerCase(), best = -1, bl = 0;
+
+        for (var t2 = 0; t2 < ts.length; t2++) {
+
+          var pp = l2.indexOf(ts[t2]);
+
+          if (pp >= 0 && (best < 0 || pp < best)) { best = pp; bl = ts[t2].length; }
+
+        }
+
+        if (best < 0) { frag.appendChild(document.createTextNode(rest)); break; }
+
+        if (best > 0) frag.appendChild(document.createTextNode(rest.slice(0, best)));
+
+        var mk = document.createElement('mark');
+
+        mk.className = 'srch-mark';
+
+        mk.textContent = rest.substr(best, bl);
+
+        frag.appendChild(mk);
+
+        marks.push(mk);
+
+        rest = rest.slice(best + bl);
+
+        if (!rest) break;
+
+      }
+
+      if (node.parentNode) node.parentNode.replaceChild(frag, node);
+
+    }
+
+  }
+
+
+
+  /* ---------- 定位到结果 ---------- */
+
+  function go(it) {
+
+    if (!it || !it.el) return;
+
+    var p = it.el;
+
+    while (p) { if (p.tagName === 'DETAILS') p.open = true; p = p.parentElement; }
+
+    root.classList.remove('on');
+
+    var el = it.el;
+
+    requestAnimationFrame(function () {
+
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      el.classList.remove('srch-flash');
+
+      void el.offsetWidth;
+
+      el.classList.add('srch-flash');
+
+      setTimeout(function () { el.classList.remove('srch-flash'); }, 1900);
+
+    });
+
+  }
+
+
+
+  /* ---------- 渲染 ---------- */
+
+  function render() {
+
+    var q = input.value, ts = terms(q);
+
+    hits = []; sel = -1;
+
+    panel.innerHTML = '';
+
+    if (!ts.length) { root.classList.remove('on'); clearMarks(); return; }
+
+
+
+    for (var i = 0; i < idx.length; i++) {
+
+      var s = score(idx[i], ts);
+
+      if (s >= 0) hits.push({ it: idx[i], s: s });
+
+    }
+
+    hits.sort(function (a, b) { return b.s - a.s || a.it.n - b.it.n; });
+
+    root.classList.add('on');
+
+
+
+    if (!hits.length) {
+
+      panel.innerHTML = '<div class="srch-empty">未找到与「' + esc(q) + '」相关的内容。<br>可尝试国家名、企业名或条目编号，如 <b>越南</b>、<b>中车</b>、<b>CT-44</b>。</div>';
+
+      panel.classList.add('has');
+
+      highlight(ts);
+
+      return;
+
+    }
+
+    var top = hits.slice(0, 40), html = '';
+
+    html += '<div class="srch-sum">共 ' + hits.length + ' 条命中' + (hits.length > 40 ? '（显示前 40 条）' : '') + ' · ↑↓ 选择 · Enter 定位 · Esc 关闭</div>';
+
+    for (var k = 0; k < top.length; k++) {
+
+      var it = top[k].it;
+
+      html += '<a class="srch-item' + (k === 0 ? ' cur' : '') + '" href="javascript:void(0)" data-ix="' + k + '">' +
+
+        '<div class="srch-meta"><span class="srch-tag">' + it.type + '</span>' +
+
+        (it.id ? '<span class="srch-id">' + esc(it.id) + '</span>' : '') +
+
+        (it.sub ? '<span class="srch-sub">' + esc(it.sub.slice(0, 34)) + '</span>' : '') + '</div>' +
+
+        '<div class="srch-tit">' + emph(it.title, ts) + '</div>' +
+
+        '<div class="srch-snip">' + emph(snippet(it.raw, ts), ts) + '</div></a>';
+
+    }
+
+    panel.innerHTML = html;
+
+    panel.classList.add('has');
+
+    sel = 0;
+
+    highlight(ts);
+
+  }
+
+
+
+  /* ---------- 事件 ---------- */
+
+  function setCur(i) {
+
+    var items = panel.querySelectorAll('.srch-item');
+
+    if (!items.length) return;
+
+    if (i < 0) i = items.length - 1;
+
+    if (i >= items.length) i = 0;
+
+    for (var k = 0; k < items.length; k++) items[k].classList.remove('cur');
+
+    items[i].classList.add('cur');
+
+    sel = i;
+
+    items[i].scrollIntoView({ block: 'nearest' });
+
+  }
+
+
+
+  input.addEventListener('input', function () {
+
+    clearTimeout(timer);
+
+    root.classList.toggle('on', !!input.value.trim());
+
+    timer = setTimeout(render, 140);
+
+  });
+
+
+
+  input.addEventListener('keydown', function (e) {
+
+    if (e.key === 'ArrowDown') { e.preventDefault(); setCur(sel + 1); }
+
+    else if (e.key === 'ArrowUp') { e.preventDefault(); setCur(sel - 1); }
+
+    else if (e.key === 'Enter') {
+
+      e.preventDefault();
+
+      var cur = panel.querySelector('.srch-item.cur');
+
+      if (cur) {
+
+        var ix = parseInt(cur.getAttribute('data-ix'), 10);
+
+        go(hits[ix].it);
+
+      }
+
+    } else if (e.key === 'Escape') {
+
+      input.value = ''; root.classList.remove('on'); clearMarks(); input.blur();
+
+    }
+
+  });
+
+
+
+  panel.addEventListener('click', function (e) {
+
+    var a = e.target.closest && e.target.closest('.srch-item');
+
+    if (!a) return;
+
+    e.preventDefault();
+
+    var ix = parseInt(a.getAttribute('data-ix'), 10);
+
+    if (hits[ix]) go(hits[ix].it);
+
+  });
+
+
+
+  clearBtn.addEventListener('click', function () {
+
+    input.value = '';
+
+    root.classList.remove('on');
+
+    clearMarks();
+
+    input.focus();
+
+  });
+
+
+
+  document.addEventListener('click', function (e) {
+
+    if (!root.contains(e.target)) root.classList.remove('on');
+
+  });
+
+
+
+  document.addEventListener('keydown', function (e) {
+
+    var tag = (document.activeElement && document.activeElement.tagName) || '';
+
+    var typing = tag === 'INPUT' || tag === 'TEXTAREA' || document.activeElement.isContentEditable;
+
+    if ((e.key === 'k' || e.key === 'K') && (e.metaKey || e.ctrlKey)) {
+
+      e.preventDefault(); input.focus(); input.select();
+
+    } else if (e.key === '/' && !typing) {
+
+      e.preventDefault(); input.focus();
+
+    }
+
+  });
+
+
+
+  buildIndex();
+
+})();
+
+
+
+</script>
+<script data-bound="1">
+
+(function(){
+
+  var box=document.querySelector('.po-legend'); if(!box) return;
+
+  box.addEventListener('click',function(e){
+
+    var b=e.target.closest('.lg'); if(!b) return;
+
+    var f=b.getAttribute('data-f');
+
+    var all=box.querySelectorAll('.lg'); for(var i=0;i<all.length;i++) all[i].classList.remove('on');
+
+    b.classList.add('on');
+
+    var poss=document.querySelectorAll('details.po');
+
+    for(var j=0;j<poss.length;j++){
+
+      var show = (f==='all') || (poss[j].getAttribute('data-f')===f);
+
+      poss[j].classList.toggle('po-hidden', !show);
+
+    }
+
+  });
+
+})();
+
+</script>
+<div id="gate" style="position:fixed; inset:0; z-index:99999; background:linear-gradient(135deg,#0b2545,#13396b); display:flex; align-items:center; justify-content:center; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif">
+
+  <div style="background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.16); border-radius:16px; padding:34px 38px; width:340px; max-width:90vw; text-align:center; box-shadow:0 24px 70px rgba(0,0,0,.45)">
+
+    <div style="font-size:32px; margin-bottom:8px">🔒</div>
+
+    <h2 style="color:#fff; margin:0 0 6px; font-size:20px; font-weight:800">门户已加密</h2>
+
+    <p style="color:#9fb4d4; font-size:13px; margin:0 0 22px">请输入访问密码以查看内容</p>
+
+    <input id="gate-pw" placeholder="访问密码" type="password" style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.08); color:#fff; font-size:15px; outline:none; box-sizing:border-box">
+
+    <button id="gate-btn" style="width:100%; margin-top:14px; padding:12px; border:none; border-radius:10px; background:linear-gradient(135deg,#f0a500,#ffce5c); color:#0b2545; font-weight:800; font-size:15px; cursor:pointer">进入门户</button>
+
+    <div id="gate-err" style="color:#ff8a8a; font-size:13px; margin-top:12px; min-height:18px"></div>
+
+  </div>
+
+</div>
+
+
+<script>
+
+(function(){
+
+  var EXPECTED="f9a082556f5b9a0b162093a6a64fef36956469d0d587e4eee346f43462298bc1";
+
+  var gateBox=document.getElementById('gate');
+
+  function reveal(){ if(gateBox&&gateBox.parentNode) gateBox.parentNode.removeChild(gateBox); document.body.style.overflow=''; }
+
+  var GKEY='portal_unlocked_v3'; function gateToday(){ try{ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai'}).format(new Date()); }catch(e){ return new Date().toISOString().slice(0,10); } } try{ if(localStorage.getItem(GKEY)===gateToday()){ reveal(); return; } }catch(e){}
+
+  document.body.style.overflow='hidden';
+
+  function sha256Hex(str){
+
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(str))
+
+      .then(function(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ('0'+b.toString(16)).slice(-2); }).join(''); });
+
+  }
+
+  function tryUnlock(){
+
+    var inp=document.getElementById('gate-pw'); var v=inp.value; if(!v){ return; }
+
+    sha256Hex(v).then(function(h){
+
+      if(h===EXPECTED){ try{localStorage.setItem(GKEY,gateToday());}catch(e){} reveal(); }
+
+      else { var e=document.getElementById('gate-err'); e.textContent='密码错误，请重试'; inp.style.borderColor='#ff8a8a'; inp.value=''; inp.focus(); }
+
+    }).catch(function(){ var e=document.getElementById('gate-err'); e.textContent='浏览器不支持加密，请换现代浏览器'; });
+
+  }
+
+  document.getElementById('gate-btn').addEventListener('click', tryUnlock);
+
+  document.getElementById('gate-pw').addEventListener('keydown', function(e){ if(e.key==='Enter') tryUnlock(); });
+
+  document.getElementById('gate-pw').focus();
+
+})();
+
+</script>
+</body>
+</html>
